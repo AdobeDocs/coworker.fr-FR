@@ -48,7 +48,7 @@ Coworker confirme que les dimensions et mesures de votre projet sont mappées à
 
 ## Commencez par un plan détaillé d’AA vers CJA
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508679/?captions=fre_fr&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
