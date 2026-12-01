@@ -4,10 +4,10 @@ title: Workflows de conversation avec un collègue
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
-ht-degree: 7%
+source-wordcount: '9536'
+ht-degree: 8%
 ---
 # Workflows de conversation avec un collègue {#use-cases}
 
@@ -21,13 +21,13 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Expérience de marque
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Mettre à jour des pages AEM](brand-visibility/author-web-pages.md) | Effectuez des actions telles que la mise à jour, la suppression, le remplacement ou l’ajout d’éléments de contenu pour que les expériences restent exactes et à jour. Les entrées peuvent être en langage naturel ou des annotations visuelles telles que des PDF ou des captures d’écran. | `aem-sites-pages-update` | Adobe Experience Manager (AEM) - AEM Sites | Le &lt;URL> mettez à jour le titre en Hello World<br><br>le &lt;URL> modifiez le bouton « Prenez notre Quiz du café » en une version plus attrayante<br><br>Mettez à jour &lt;URL> en fonction du <br><br> ci-joint. Le &lt;URL> Je souhaite ajouter une nouvelle section teaser au bas de la page à propos d’une promotion que nous organisons au mois d’août et qui consiste à acheter une machine à café et à obtenir 2 sachets de café gratuits. Retrouvez également l’image d’amis buvant du café et utilisez-la dans le teaser |
 | Mise à jour d’AEM en bloc | exécuter des actions en bloc sur plusieurs pages en même temps, telles que la suppression, le remplacement ou l’ajout d’éléments de contenu, pour que les expériences restent exactes et à jour. | `aem-sites-pages-bulkreplace` | Adobe Experience Manager (AEM) - AEM Sites | sur &lt;chemin aem>, mettez à jour toutes les pages qui contiennent la copie « MyBarista\ » vers « BrewPass ». |
 | Passer de Figma au fragment de contenu visuel | Importez des conceptions directement de Figma dans Adobe Experience Manager à l’aide du langage naturel. Cette compétence crée automatiquement le modèle de contenu, le fragment de contenu, les ressources et le modèle de visualisation requis, ce qui permet aux utilisateurs professionnels de passer de la conception au contenu prêt pour le web en quelques minutes, sans configuration manuelle. | `aem-sites-visualcontentfragments-create` | Adobe Experience Manager (AEM) - AEM Sites | Importer depuis &lt;Image_URL> |
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Créer un formulaire | Générez un nouveau formulaire adaptatif à partir d’une description en langage clair, d’un brief joint, d’une image ou d’un PDF | `aem-forms-adaptiveform-create` | Adobe Experience Manager (AEM) - AEM Forms | « Créer un formulaire d’intégration d’employé »<br><br>« Créez un formulaire à l’aide du brief ci-joint (image ou pdf)« <br><br>« Créez un &lt;type de formulaire> formulaire adaptatif » |
 | Formulaire de modification/mise à jour | Modifier un formulaire existant - ajouter/modifier des champs, ajuster la disposition simple, configurer des actions d’envoi ou appliquer des modifications à partir d’un document de directives joint | `aem-forms-adaptiveform-edit` | Adobe Experience Manager (AEM) - AEM Forms | « Ajouter le champ Deuxième prénom sous le champ Prénom »<br><br>« Placer les champs Prénom et Nom dans une disposition à 2 colonnes, 50/50 »<br><br>« Configurer le formulaire pour envoyer des données à un point d’entrée REST »<br><br>« Mettre à jour ce formulaire pour qu’il corresponde au document d’instructions joint »<br><br>« Ajouter le champ &lt;nom du champ> sous le champ &lt;champ existant> » |
@@ -42,7 +42,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ### Développement
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Gestion des pipelines Cloud Manager | Créer, exécuter et surveiller les pipelines AEM Cloud Manager, y compris les journaux, les artefacts, les variables et les paramètres | `cloud-manager-pipeline-management` | Adobe Experience Manager (AEM) | « Répertorier les pipelines pour le programme 12345 »<br><br>« Quel est l’état de mon dernier pipeline ? » |
 | Gestion des environnements Cloud Manager | Création, configuration et maintenance des environnements AEM Cloud Manager, y compris les RDE, les variables d’environnement, les journaux et les sauvegardes | `cloud-manager-environment-management` | Adobe Experience Manager (AEM) | « Répertorier mes environnements pour le programme 12345« <br><br>« Réinitialiser mon RDE » |
@@ -57,7 +57,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ### Intégration
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Intégration guidée de bout en bout | Orchestre le cycle de vie complet de l’intégration, la sélection du référentiel, la délégation au dossier, la balise, les métadonnées, l’importation et la recherche des sous-compétences, si vous ne connaissez pas la tâche d’intégration spécifique dont vous avez besoin. | `aem-onboarding-workflow` | Adobe Experience Manager (AEM) - AEM Assets | « Intégration de notre équipe à AEM Assets »<br><br>« Découvrez comment intégrer la gestion des ressources numériques AEM » |
 | Conception et création de hiérarchies de dossiers | Recommande et crée des structures de dossiers évolutives dans AEM Assets (sous `/content/dam`) en fonction des besoins de l’entreprise ou des entrées CSV. | `aem-folder-management` | Adobe Experience Manager (AEM) - AEM Assets | « Recommander une structure de dossiers pour nos ressources marketing de style de vie »<br><br>« Créer des dossiers basés sur ce fichier CSV » |
@@ -72,7 +72,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ### Découverte de contenu
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Recherche par thème sémantique | Recherchez des ressources par concept, humeur ou thème visuel à l’aide de la correspondance sémantique optimisée par l’IA. | `aem-assets-discovery` | Adobe Experience Manager (AEM) - AEM Assets | « Retrouvez-moi des images de style de vie du café du matin » |
 | Recherche par métadonnées personnalisées | Filtrez les ressources en fonction de champs de métadonnées personnalisés (par exemple, mélange de café, marque, niveau de rôti). | `aem-assets-discovery` | Adobe Experience Manager (AEM) - AEM Assets | « Rechercher des ressources où `Coffee Blend` est `Morning Muse`« <br><br>« Obtenez-moi des ressources dont la licence n’a pas expiré »<br><br>« Recherchez-moi des ressources dont le nom de campagne n’est pas défini (la propriété doit être indexée pour obtenir les résultats appropriés). » |
@@ -85,7 +85,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ### Optimisation du contenu
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Création de rendus haute résolution et rendus optimisés pour les canaux | Générer de nouveaux rendus d’une ressource à une résolution et un niveau de qualité spécifiés, ce qui facilite la préparation de variations prêtes pour le canal sans modification manuelle. Vous pouvez également produire des rendus adaptés aux exigences spécifiques de la plateforme, telles que les histoires Instagram, en veillant à ce que les ressources respectent automatiquement les directives de format, de ratio et de qualité. | `aem-assets-content-optimisation` | Adobe Experience Manager (AEM) - AEM Assets | « Créer un rendu `2000px` en tant que `JPEG` avec `80% quality`« <br><br>« Créez un rendu pour une histoire Instagram » |
 | Recouvrements de marque et génération composite | Appliquez des graphiques promotionnels, des superpositions ou des badges à des ressources existantes avec un emplacement précis, ce qui permet de créer rapidement des composites prêts pour la campagne. | `aem-assets-content-optimisation` | Adobe Experience Manager (AEM) - AEM Assets | « Recouvrez l’image avec des graphiques de réduction `30%` sur la bannière promotionnelle, en la plaçant `100px` depuis le centre » |
@@ -97,7 +97,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Gouvernance de marque
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Règle et recherche de segment | Récupérer des instructions détaillées sur la marque, par segment, marché ou catégorie | enterprise-context | Adobe Experience Manager (AEM) | « Quelles sont les directives relatives au ton de la voix pour cette marque ?« <br>« Énumérez les catégories d&#39;allégations utilisées dans le secteur de la santé vertical » |
 | Évaluer le contenu par rapport aux directives de la marque | Évaluez une page, un bloc de texte ou une image publié/créé par rapport aux contrôles de marque configurés. | aem-gouvernance | Adobe Experience Manager (AEM) | « Évaluer cette page de destination par rapport aux directives de SecurBank »<br>« Ce slogan est-il conforme à nos contrôles de la tonalité vocale ? » |
@@ -110,7 +110,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Informations sur les données
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Extraire les rapports et mesures CJA et AA](data-insights/analytics-chat.md) | Requête sur CJA ou AA en temps réel pour extraire des mesures, des dimensions, des segments, des vues de données et des suites de rapports | `cja`, `aa` | Customer Journey Analytics (CJA), Adobe Analytics (AA) | « Afficher les pages vues au cours des 30 derniers jours » <br> « Répertorier les segments principaux dans la vue de données principale » |
 | Analyse comparative | Comparaison de mesures sur plusieurs canaux, périodes ou segments côte à côte | `cja-root-cause-analysis`, `cja`, `aa-root-cause-analysis`, `aa`, `dx-api`, `knowledge-graph` | Customer Journey Analytics (CJA), Adobe Analytics (AA) | « Comparer le chiffre d’affaires par canal, mois après mois » <br> « À quoi ressemble la conversion entre appareils mobiles et ordinateurs de bureau ce trimestre ? » |
@@ -128,7 +128,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Audiences
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Créer des audiences à partir du langage naturel](audiences/create-audience-from-natural-language.md) | Orchestrez la création d’audiences étape par étape avec l’approbation de l’utilisateur à chaque phase. Cela inclut les audiences B2C et B2B. | `audience-creation-flow` | Real-Time CDP | « Créer une audience d’utilisateurs ayant effectué des achats au cours des 30 derniers jours » <br> « Créer un segment pour les membres du programme de fidélité à forte valeur ajoutée en Californie » |
 | Création de définitions PQL | Assembler les définitions d’audience à partir des propriétés XDM, des événements comportementaux ou des audiences existantes ; prendre en charge l’agrégation et les fenêtres temporelles | `segment-definition-assembly` | Real-Time CDP | « Création d&#39;un PQL pour les personnes qui ont consulté plus de 3 produits mais n&#39;ont pas effectué d&#39;achats » <br> « Ajouter une période de 7 jours à ma condition d&#39;événement » |
@@ -144,7 +144,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Parcours
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Créer des parcours à partir du langage naturel](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-create){target="_blank"} | Orchestrer la création de parcours dans AJO à partir d’une invite de texte ou d’une image/d’un diagramme de flux chargé | `journey-create` | Adobe Journey Optimizer (AJO) | « Création d&#39;un parcours de bienvenue qui envoie un e-mail après l&#39;inscription, attend 3 jours, puis envoie un suivi » <br> « Création d&#39;un parcours à partir de cette image de diagramme de flux chargée » |
 | [Analyser les conflits de parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | Détecter les chevauchements d’audience, les collisions planifiées et les problèmes de déduplication entre les parcours actifs | `journey-analyze-conflict` | Adobe Journey Optimizer (AJO) | « Mon parcours d&#39;abandon de panier est-il en conflit avec d&#39;autres parcours ? » <br> « Vérifier s’il y a chevauchement des audiences entre mes parcours actifs » |
@@ -154,8 +154,8 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 | [Analyse Des Performances Commerciales](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | Analysez les performances du parcours et identifiez les opportunités d’optimisation concrètes pour les parcours peu performants. <br> Faites apparaître les tendances, les goulets d’étranglement et les facteurs susceptibles de favoriser des résultats inférieurs afin d’améliorer l’engagement et la conversion. <br> Obtenez des recommandations exploitables pour ajuster la conception du parcours, le ciblage ou la stratégie de messagerie en fonction des informations sur les performances commerciales. | Analyse de parcours | Adobe Journey Optimizer (AJO) | « Analysez les performances du parcours [Nom du Parcours] et recommandez des optimisations. » <br> « Pourquoi le parcours [Nom du Parcours] est-il moins performant que le mois dernier ? » <br> « Que dois-je modifier pour améliorer les performances du parcours [Nom du Parcours] ? » <br> « Quelles parties du parcours [Nom du parcours] limitent probablement la conversion ou l’engagement ? » |
 | [Analyser l’hygiène des parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | Vérifiez votre inventaire de parcours pour identifier les problèmes d’hygiène de la configuration. <br> Recherchez les noms manquants ou génériques, les parcours actifs ou dans un état de brouillon obsolètes, les parcours surdimensionnés, les parcours fermés de longue date et les noms d’actions et d’événements similaires. <br> Obtenez des recommandations pour nettoyer et stabiliser votre configuration. | Analyse de parcours | Adobe Journey Optimizer (AJO) | « Vérifier la configuration de mes parcours. » <br> « Lequel de mes parcours est périmé ou a besoin d&#39;être nettoyé ? » |
 | [Comparer les versions de parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-analyze){target="_blank"} | Comparez deux versions de parcours et passez en revue une comparaison structurée des modifications des propriétés au niveau du nœud, de la connexion et du parcours | `journey-analyze-version-comparison` | Adobe Journey Optimizer (AJO) | « Comparer les versions 2 et 3 de mon parcours de bienvenue » <br> « Qu’est-ce qui a changé entre ces deux versions de parcours ? » |
-| [Tracer les profils via un parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#trace-journey-profile){target="_blank"} | Obtenez des données d’exécution en lecture seule au niveau du profil pour un parcours publié. <br> Découvrez le nombre de profils entrés dans chaque nœud et comment ils se répartissent entre les branches. <br> Identifiez les profils en erreur et pourquoi, ou suivez le chemin d’accès nœud par nœud d’un seul profil. | Trace du profil de Parcours | Adobe Journey Optimizer (AJO) | « Tracer les profils via [Nom du Parcours]. » <br> « Quels profils ont rencontré une erreur dans [Nom du Parcours] au cours des 7 derniers jours, à quel nœud, et pourquoi ? » <br> « Afficher le chemin d’accès du profil [ID ou de l’e-mail] via [Nom du Parcours]. » |
-| [Analyser la chronologie d’exécution du parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-execution-timeline){target="_blank"} | Obtenez la chronologie de bout en bout d’un lot de parcours Lecture d’audience. <br> Découvrez la durée nécessaire et le moment où l’exportation de l’audience, l’exécution du parcours et la diffusion ont commencé et se sont terminées. <br> Obtenez les P95 et P99 au niveau du profil pour l’entrée, la sortie ou l’heure d’exécution. | Parcours Execution Timeline | Adobe Journey Optimizer (AJO) | « Combien de temps a pris l’exécution du parcours Lecture d’audience [Nom du Parcours] ? » <br> « Afficher les délais d’exportation de l’audience, d’exécution du parcours et de diffusion pour [Nom du Parcours] par lot. » <br> « Quel lot de [Nom du Parcours] a pris le plus de temps et quelle étape a provoqué le retard ? » |
+| [Tracer les profils via un parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#trace-journey-profile){target="_blank"} | Obtenez des données d’exécution en lecture seule au niveau du profil pour un parcours publié. <br> Découvrez le nombre de profils entrés dans chaque nœud et comment ils se répartissent entre les branches. <br> Identifiez les profils en erreur et pourquoi, ou suivez le chemin d’accès nœud par nœud d’un seul profil. | Suivre le profil de parcours | Adobe Journey Optimizer (AJO) | « Tracer les profils via [Nom du Parcours]. » <br> « Quels profils ont rencontré une erreur dans [Nom du Parcours] au cours des 7 derniers jours, à quel nœud, et pourquoi ? » <br> « Afficher le chemin d’accès du profil [ID ou de l’e-mail] via [Nom du Parcours]. » |
+| [Analyser la chronologie d’exécution du parcours](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/orchestrate-journeys/journeys-coworker-skills#journey-execution-timeline){target="_blank"} | Obtenez la chronologie de bout en bout d’un lot de parcours Lecture d’audience. <br> Découvrez la durée nécessaire et le moment où l’exportation de l’audience, l’exécution du parcours et la diffusion ont commencé et se sont terminées. <br> Obtenez les P95 et P99 au niveau du profil pour l’entrée, la sortie ou l’heure d’exécution. | Chronologie d’exécution des parcours | Adobe Journey Optimizer (AJO) | « Combien de temps a pris l’exécution du parcours Lecture d’audience [Nom du Parcours] ? » <br> « Afficher les délais d’exportation de l’audience, d’exécution du parcours et de diffusion pour [Nom du Parcours] par lot. » <br> « Quel lot de [Nom du Parcours] a pris le plus de temps et quelle étape a provoqué le retard ? » |
 
 **Informations connexes**
 
@@ -164,7 +164,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 ## Gestion de contenu Journey Optimizer
 
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Appliquer des conseils de marque](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Recherchez, sélectionnez et appliquez des directives de marque approuvées pour la voix, l’écriture, l’imagerie, la terminologie et les conseils juridiques de la campagne. | `brand-lookup` | Adobe Journey Optimizer (AJO) | « Tirez les consignes d&#39;écriture et visuelles pour notre marque Acme. » |
 | [Vérifier la préparation du contenu](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Examinez le contenu de la campagne pour connaître la voix de la marque, la qualité éditoriale, l’engagement, la clarté et la préparation. | `check-content-readiness` | Adobe Journey Optimizer (AJO) | « Le contenu de cet e-mail est-il prêt à être envoyé ? Vérifiez la voix de la marque, la clarté, l’accessibilité et la conformité. » |
@@ -176,7 +176,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 | [Créer un résumé de contenu](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Transformer un sens de campagne approuvé en exigences pour l’offre, le ton, les messages clés, le canal, les paramètres régionaux, les variantes et le contenu requis. | `content-brief` | Adobe Journey Optimizer (AJO) | « Transformez ce résumé en conditions d’écriture pour un e-mail de reconquête à chaud destiné aux abonnés américains obsolètes : 20 % de réduction jusqu’au dimanche, avec CTR comme indicateur de performance clé. » |
 | [Générer des images](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Créez ou transformez des visuels de campagne pour les emplacements approuvés, y compris des images principales, des recadrages, des superpositions, des variantes et des ressources signées. | `generate-image` | Adobe Journey Optimizer (AJO) | « Générez une image de héros premium pour cet e-mail de vente de printemps à l’aide de la direction de marque approuvée. » |
 | [Enregistrer le contenu du canal](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Enregistrez le contenu de campagne approuvé en tant que brouillon de ressource ou remplissez-le dans un modèle source dans AJO ou une autre solution d’action prise en charge. | `save-channel-content` | Adobe Journey Optimizer (AJO) | « Renseignez le contenu approuvé dans le modèle source et préparez-le pour révision. » |
-| [Réviser et régénérer le contenu](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Appliquez les modifications confirmées au contenu de la campagne existante, y compris la formulation, le ton, la traduction, les objets, les appels à l’action et les résultats de la révision. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | « Réchauffez le ton tout en préservant l’offre approuvée et le CTA. » |
+| [Réviser et régénérer le contenu](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Appliquez les modifications confirmées au contenu de campagne existant, y compris la formulation, la tonalité, la traduction, l’objet, les appels à l’action et les résultats de la révision. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | « Réchauffez le ton tout en préservant l’offre approuvée et le CTA. » |
 
 **Informations connexes**
 
@@ -184,7 +184,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Programmes marketing
 
-| Workflow | Description | Compétence(s) | Application | Exemples de prompt |
+| Workflow | Description | Compétence(s) | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Créer un programme | Adaptez un modèle de programme existant en un nouveau programme, avec des campagnes intelligentes, des planifications et des e-mails d’espace réservé générés à partir d’une description en langage clair ou d’un résumé chargé | `build-programs` | Adobe Marketo Engage | « Créez un programme d’enregistrement de webinaire pour notre démonstration de produit d’août »<br><br>« Créez un programme qui se déclenche lorsqu’un prospect obtient un score de 50 »<br><br>« Créez une série de réengagement de 3 e-mails pour les prospects inactifs depuis 90 jours » |
 | Créer un programme à partir d’un brief | Convertissez un résumé en langage clair ou un document de campagne téléchargé en programme de travail : clonez le modèle correspondant le plus proche, transférez les campagnes et jetons intelligents et mettez à jour les détails des événements. Les nouvelles campagnes intelligentes restent désactivées pour votre examen. | `build-programs` | Adobe Marketo Engage | « J&#39;organise un webinaire le 10 septembre à Chicago. Configurer le programme pour moi »<br><br>« Configurez le programme de la tournée du mois prochain à partir de ce résumé et mettez à jour les jetons d’événement » |
@@ -193,7 +193,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 ## Fidélité
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Créer, modifier et gérer des défis de fidélité](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/loyalty-challenges/loyalty-coworker-skills#loyalty-challenge-management){target="_blank"} | Simplifier et accélérer la gestion des programmes de fidélité | `loyalty` | Adobe Journey Optimizer (AJO) | « Créez un défi pour encourager vos membres à essayer une nouvelle boisson saisonnière » <br> « Montrez-moi les défis de fidélité avec les taux de chute les plus élevés pour les membres. » |
 | [Analyser les performances du programme de fidélité](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/loyalty-challenges/loyalty-coworker-skills#loyalty-data-insight){target="_blank"} | Interrogez et analysez les points de fidélité, les niveaux de membre, les remboursements et les mesures de chiffre d’affaires en langage naturel | `loyalty-insights` | Adobe Journey Optimizer (AJO) | « Combien de points de fidélité ont été accordés en août 2026 ? » <br> « Affichez le chiffre d’affaires total du programme de fidélité ventilé par jour au cours du mois d’août 2026. » |
@@ -207,7 +207,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 Utilisez le Module de conversation des collègues pour gérer les objets de prise de décision dans Adobe Journey Optimizer : créer et tenir à jour des règles d’éligibilité, des formules de classement, des expressions de limitation de la fréquence et des éléments de décision à partir d’invites en langage naturel.
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Créer, gérer, simuler et optimiser des règles de prise de décision](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/decisioning/experience-decisioning/experience-decisioning-coworker-skills#rules-ranking){target="_blank"} | Utilisez le langage naturel pour créer, rechercher, corriger et supprimer des règles d’éligibilité, des formules de classement et des expressions de limitation de la fréquence des offres et des éléments, et obtenez une explication en anglais clair. <br> Validez-les et testez-les par rapport à trois profils maximum. <br> Réécrivez-les pour les adapter aux limites de taille de PQL, sans écrire manuellement la syntaxe PQL. | Workflow des règles de prise de décision | Adobe Journey Optimizer (AJO) | « Créez une règle d’éligibilité ciblant les membres du programme de fidélité de niveau 2 ou supérieur.« <br><br>« Expliquez-moi cette règle en langage naturel.« <br><br>« Simulez cette règle avec des profils de test.« <br><br>« Optimisez cette règle PQL pour moi.« <br><br>« Répertoriez les formules de classement.« <br><br>« Créez une règle de limitation qui compte les événements de clic. » |
 | [Créer et gérer des éléments de décision](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/decisioning/experience-decisioning/experience-decisioning-coworker-skills#decisioning-offer-item-workflow){target="_blank"} | Créez des éléments de décision (offres) en les décrivant dans la conversation, y compris les libellés ou les balises, l’éligibilité, les plannings, le capping de la fréquence, les fragments de contenu et les attributs personnalisés. <br> Mettre à jour, approuver, annuler l&#39;approbation, archiver ou supprimer définitivement des éléments. <br> Créer ou mettre à jour plusieurs éléments à la fois à partir d’un fichier CSV ou d’une liste. | Workflow de prise de décision concernant l’élément d’offre | Adobe Journey Optimizer (AJO) | « Créez une offre limitée sur un emplacement nommé comme drc.« <br><br>« Créez des éléments de décision à partir de ce fichier CSV.« <br><br>« Approuvez l’élément de vente d’été.« <br><br>« Archivez cette offre. » |
@@ -222,7 +222,7 @@ Utilisez le Module de conversation des collègues pour gérer les objets de pris
 >
 >Process Manager est dans la version **bêta**. Pour en savoir plus sur Process Manager, lisez la [présentation de Process Manager](https://experienceleague.adobe.com/fr/docs/experience-platform/process-manager/home).
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Créateur Process Manager | Conception, création, mise à jour, renommage et suppression des processus dans Process Manager. Liste des types de tâches disponibles pour Process Manager. | `process-manager-builder` | Gestionnaire des processus | « Répertoriez tous les processus disponibles que vous pouvez utiliser dans Process Manager. » |
 | Opérateur d’exécution Process Manager | Démarrez une exécution, vérifiez le statut et l’historique de vos exécutions, découvrez pourquoi une exécution a échoué, réexécutez une exécution existante, annulez une exécution en cours. | `process-manager-run-operator` | Gestionnaire des processus | « Vérifiez l’historique des exécutions dans le processus type. » |
@@ -230,7 +230,7 @@ Utilisez le Module de conversation des collègues pour gérer les objets de pris
 
 ## Canaux
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Inspecter les configurations de canal](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channels/channels-coworker-skills#channel-operation){target="_blank"} | Affichez, répertoriez, recherchez et examinez vos configurations (préréglages) de canal en lecture seule et vos informations d’identification pour les canaux standard tels que les e-mails, les SMS, les notifications push, le publipostage direct, les messages in-app et les messages web. <br> Parcourez également les ressources associées telles que les informations d’identification push, les sous-domaines de messagerie, les informations d’identification SMS et WhatsApp, les routages de fichiers, les paramètres du canal LINE et le registre des activités en direct. | Opération du canal | Adobe Journey Optimizer (AJO) | « Quels préréglages de canal sont disponibles dans mon sandbox ? » <br> « Afficher toutes mes configurations de canal e-mail. » <br> « Quelle adresse d’expéditeur et à quoi répondre sont configurés pour ma configuration d’e-mail marketing ? » |
 | [Créer et gérer des canaux personnalisés](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/channels/channels-coworker-skills#channel-builder){target="_blank"} | Créer, tester, mettre à jour, répertorier, récupérer et supprimer des canaux sortants personnalisés à partir d’une configuration manuelle, d’une commande curl ou d’un lien de document API. <br> Découvrez la configuration des canaux, l’authentification, la limitation et la définition de la payload | Créateur de canaux | Adobe Journey Optimizer (AJO) | « Aidez-moi à créer un canal personnalisé pour mon fournisseur SMS. » <br> « Créez un canal personnalisé à partir de cette référence d’API : [link]. » <br> « Répertorier mes canaux personnalisés. » |
@@ -245,7 +245,7 @@ Utilisez le Module de conversation des collègues pour planifier, générer, év
 
 ### Copie du message
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Capturer le résumé marketing](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} | Capture la stratégie de campagne et amorce le briefing de création. | `capture-marketing-brief` | Adobe Journey Optimizer (AJO) | « Créer un brief marketing pour notre lancement de produit saisonnier » <br> « Transformer cette stratégie de campagne en brief marketing » |
 | [Capturer le briefing de création](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} | Structure la spécification d’exécution de la copie et crée la matrice du plan de contenu. | `capture-creative-brief` | Adobe Journey Optimizer (AJO) | « Créer un briefing de création à partir de ce brief marketing approuvé » <br> « Créer une matrice de plan de contenu pour notre campagne par e-mail et SMS » |
@@ -260,7 +260,7 @@ Utilisez le Module de conversation des collègues pour planifier, générer, év
 
 ### Conception d’e-mails
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Composer un e-mail](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} | Les plans bloquent la structure et le style d’un objectif marketing et des entrées de marque. | `compose-email` | Adobe Journey Optimizer (AJO) | « Planifiez une mise en page d’e-mail pour le lancement de notre produit à l’aide de nos directives de marque. » <br> « Composez un e-mail de bienvenue avec une section principale, les points forts du produit et un call to action. » |
 | [Créer un e-mail](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} | Crée, adapte, modifie et affine un e-mail HTML à partir d’un plan de mise en page, d’une capture d’écran ou d’un lien de conception Figma. | `build-email` | Adobe Journey Optimizer (AJO) | « Créer une HTML d’e-mail à partir de ce plan de mise en page approuvé » <br> « Créer un e-mail à partir de ce lien de conception Figma » |
@@ -278,7 +278,7 @@ Utilisez le Module de conversation des collègues pour planifier, générer, év
 
 Utilisez le Module de conversation des collègues pour rechercher et inspecter les campagnes orchestrées, et pour effectuer le rendu des graphiques de workflows, dans Adobe Journey Optimizer. Ces compétences sont en lecture seule : la création ou la modification de campagnes orchestrées n’est pas prise en charge par le jeu d’outils actuel et les analyses de campagnes orchestrées et les rapports de performances ne sont pas pris en charge.
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Rechercher et parcourir les campagnes orchestrées](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-list){target="_blank"} | Répertoriez, parcourez, filtrez, recherchez, comptez ou obtenez un aperçu de vos campagnes orchestrées, présentées sous la forme d’un tableau de bord avec des cartes de mesures, des graphiques et un tableau de campagne | Liste des campagnes orchestrées | Adobe Journey Optimizer (AJO) | « Répertorier toutes mes campagnes orchestrées. » <br> « Montrez-moi les campagnes orchestrées LIVE. » <br> « Combien de campagnes orchestrées utilisent l’e-mail ? » <br> « Afficher les campagnes orchestrées créées par Xavier. » <br> « Parcourez les campagnes orchestrées dans le sandbox prod. » <br> « Filtrez les campagnes orchestrées par statut BROUILLON. » |
 | [Inspecter une campagne orchestrée](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/campaigns/orchestrated-campaigns/orchestrated-campaigns-coworker-skills#orchestrated-campaign-get){target="_blank"} | Obtenez toutes les informations sur une campagne orchestrée unique nommée ou identifiée : ses détails, son statut, ses métadonnées, son historique de cycle de vie et son historique d’exécution, et visualisez son graphique d’activité | Obtention de campagne orchestrée | Adobe Journey Optimizer (AJO) | « Montrez-moi les détails de la campagne orchestrée Summer Re-engagement. » <br> « Qui a publié l&#39;OC de la série de bienvenue ? » <br> « Afficher l’historique du cycle de vie de ma campagne du 3e trimestre. » <br> « Combien de fois la campagne orchestrée Holiday Promo a-t-elle été exécutée ? » <br> « Dessinez/visualisez le graphique pour l’OC Intégration. » <br> « La campagne orchestrée Abandon de panier a-t-elle échoué ? » |
@@ -292,7 +292,7 @@ Utilisez le Module de conversation des collègues pour rechercher et inspecter l
 
 Utilisez la discussion avec vos collègues pour rechercher et mettre à jour des diffusions, gérer des ressources, explorer le modèle de données et inspecter, valider et résoudre les problèmes liés aux workflows dans Adobe Campaign v8.
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Rechercher et inspecter des diffusions | Rechercher des diffusions par nom, dossier, canal ou statut, récupérer les détails complets d’une diffusion, y compris le contenu du canal et la configuration SMTP, parcourir les modèles de contenu d’e-mail réutilisables et lire les rapports de diffusion intégrés | `find_delivery`, `describe_delivery`, `find_content_template`, `read_delivery_indicator` | Adobe Campaign v8 | « Recherchez les modèles de contenu d’e-mail dont le nom contient « newsletter ». » · « Montrez-moi les brouillons de diffusions par courriel. » · « Combien de livraisons ont échoué ce mois-ci ? » · « Quel objet et quel expéditeur cette diffusion utilise-t-elle ? » |
 | Création et mise à jour de diffusions | Créez une diffusion ou un modèle à partir d’un modèle de canal et de contenu nommé, puis modifiez le libellé et le contenu du message par canal d’une diffusion existante | `create_delivery`, `update_delivery` | Adobe Campaign v8 | « Créez un e-mail à l’aide de mon modèle de contenu Newsletter. » · « Changez l&#39;objet du courriel de lancement d&#39;été. » · « Remplacer le contenu HTML de cette diffusion ». |
@@ -308,6 +308,8 @@ Utilisez la discussion avec vos collègues pour rechercher et mettre à jour des
 **Informations connexes**
 
 * [Prise en main d&#39;Adobe Campaign](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/get-started){target="_blank"} fournit un aperçu d&#39;Adobe Campaign v8.
+* [Utiliser l&#39;IA](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
+* [Utiliser l’IA dans Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} explique comment ouvrir un collègue depuis Campaign Web et répertorie les invites suggérées.
 
 ## Optimisation
 
@@ -315,7 +317,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 
 ### Analyse des expériences et stratégie
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Parcourir et explorer les expériences | Rechercher des présentations sur les expériences, des listes, des décomptes, des résultats bruts, des informations et des opportunités | `experiment-explorer` | Adobe Target/Adobe Journey Optimizer | « Afficher mes expériences » · « Liste des tests actifs » · « Combien d’expériences sont en cours d’exécution ? » |
 | Analyse des performances de l’expérience | Obtenez des tableaux de portefeuilles, des contrôles d’intégrité pour une seule expérience, des notes de synthèse et des rapports d’expériences croisées avec des mesures, éventuellement enrichis de données CJA | `experiment-analysis` | Adobe Target/Adobe Journey Optimizer | « Comment se portent mes tests A/B ? » · « Générer un rapport pour mes activités avec les mesures CJA » · « Ce test est-il sain ? » |
@@ -324,7 +326,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 
 ### Activités et audiences cibles
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Parcourir les entités Target | Découvrez, inspectez et comptez les activités, les offres, les audiences, les mbox, les propriétés, les espaces de travail, la configuration d’AT.js, les jetons de réponse et l’historique des révisions. Peut également capturer une capture d’écran des expériences forcées d’une activité | `target-browse` | Adobe Target | « Répertorier mes tests A/B » · « Combien d’activités ont été lancées ce mois-ci ? » · « Afficher les détails de l&#39;activité 12345 » |
 | Analyse des performances des activités | Obtenez les taux de conversion, l’effet élévateur, les intervalles de confiance, les chiffres d’affaires et d’exposition pour une seule activité. Ne déclare que les faits et ne déclare jamais un gagnant | `target-analyze` | Adobe Target | « Comment se porte l’activité X ? » · « Montrez-moi l’effet élévateur de conversion » · « Quel est le VTA pour le test de passage en caisse ? » |
@@ -340,7 +342,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 
 ### Recommandations
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Parcourir les entités Recommendations | Parcourez et examinez les critères, collections, conceptions, promotions, exclusions, catalogues et flux de Recommendations, et obtenez des conseils de nettoyage et des conseils sur les attributs de catalogue | `target-recs` | Adobe Target | « Répertorier mes critères de recommandations » · « Quelles conceptions ai-je ? » · « Quelles recommandations pouvons-nous nettoyer ? » |
 | Diagnostiquer les problèmes liés à Recommendations | Suivez l’activité, les critères, le flux, la collection et la chaîne de conception pour expliquer pourquoi les recommandations sont vides, obsolètes ou non affichées | `target-recs-diagnose` | Adobe Target | « Pourquoi mes recommandations sont-elles vides ? » · « Pourquoi mon activité des recommandations a-t-elle été « résultats non prêts » pendant 48 heures ? |
@@ -348,7 +350,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 
 ## Éléments fondamentaux
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Connaissances et documentation du produit | Répondez à des questions relatives à l’utilisation, à la conception, au dépannage et aux bonnes pratiques à partir de la documentation Adobe officielle | `product-knowledge` | Toutes les applications éligibles | « Comment configurer une destination de diffusion en continu ? » <br> « Quelle est la différence entre la segmentation par lots et en flux continu ? » |
 | Requête sur les entités Experience Platform / Journey Optimizer | Servir de point d’entrée principal pour les questions sur les entités de votre plateforme ; acheminer vers KG, la découverte de champs ou les API selon les besoins | `operational-insights` | Toutes les applications éligibles | « De combien de jeux de données dispose-t-on ? » <br> « Afficher tous les parcours actifs » <br> « Répertorier mes destinations » |
@@ -362,20 +364,20 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 
 ## Gestion des données
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Trouvez des données qu’il vaut la peine d’optimiser ou de nettoyer](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Déterminez si vos données d’événement d’expérience peuvent être optimisées en faisant apparaître vos jeux de données les plus volumineux, les moins utilisés ou oubliés comme candidats au nettoyage ou à une politique de conservation du lac de données | `List datasets` | Adobe Experience Platform | « J’ai le sentiment que mes données peuvent être optimisées » <br> « M’aider à comprendre la valeur de mes données » <br> « Optimiser mes données de sandbox » <br> « Nettoyer mes jeux de données sandbox » |
 | [Examiner l’utilisation et gérer la rétention d’un jeu de données](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Une fois que vous avez trouvé un jeu de données qui mérite d’être examiné de plus près, découvrez dans quelle mesure il est utilisé, modélisez l’impact d’une politique potentielle de rétention du lac de données et définissez, modifiez ou supprimez cette politique lorsque vous êtes prêt, avec votre examen et votre approbation avant toute modification | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | « Dans quelle mesure mon jeu de données d’événements web est-il utilisé ? » <br> « Quel serait l’impact si je définissais une période de conservation de 60 jours sur ce jeu de données ? » |
 
 ## Outil Sandbox
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Déplacer des objets dans des sandbox](/help/chat/use-cases/sandbox-tooling/sandbox-tooling.md) | Migrez facilement les schémas, les audiences et d’autres configurations d’objet dans les sandbox, avec des dépendances résolues automatiquement | `sandbox-tooling-workflow` | Adobe Experience Platform | « Déplacer le schéma Luma Loyalty Members Platinum du sandbox actuel vers le sandbox de production » <br> « Promouvoir l’audience des membres du programme de fidélité Gold des États-Unis vers l’étape » |
 
 ## Alertes clients
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Gestion des abonnements aux alertes | Affichez et gérez les abonnements aux alertes par le biais de conversations en langage naturel. | `alerts-subscribe` | Adobe Experience Platform | « À quelles alertes suis-je abonné ? »<br><br>« Abonnez-moi à cette alerte.« <br><br>« Supprimez mon abonnement à cette alerte. » |
 | Vérifier l’activité d’alerte | Examinez le statut actuel de l’alerte et l’activité historique de l’alerte pour une période spécifiée. | `alerts-list` | Adobe Experience Platform | « Que s’est-il passé au cours des dernières 24 heures ?« <br><br>« Quelles alertes ont été déclenchées au cours des dernières 24 heures ?« <br><br>« Afficher les alertes actives des sept derniers jours. » |
@@ -387,7 +389,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 
 ## Workflow et planification
 
-| Workflow | Description | Compétences | Application | Exemples de prompt |
+| Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | Gérer l’espace de travail Planning | Créez et faites évoluer les espaces de travail, sections, types d’enregistrements et champs de Workfront Planning pour organiser les programmes et suivre le travail | `manage-workfront-planning`, `wf-planning-solution-architect` | Workfront Planning | « Créez un espace de travail appelé MKG Hub et configurez les types d’enregistrements pour effectuer le suivi des programmes par région » <br> « Définissez les types d’enregistrements et les relations nécessaires pour effectuer le suivi des programmes MKG sur plusieurs canaux et régions » |
 | Gérer les enregistrements Planning | Créer et mettre à jour des enregistrements de planification (campagnes, résumés) et leurs valeurs de champ dans un espace de travail | `manage-workfront-planning` | Workfront Planning | « Créer un brief pour la campagne de lancement de marque d’automne avec l’objectif, l’audience cible et les messages clés » <br> « Mettre à jour le brief de lancement de marque d’automne avec le budget et les canaux principaux » |

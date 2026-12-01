@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2141'
 ht-degree: 4%
 ---
 # Prise en main du chat des collègues {#ui-guide}
@@ -25,6 +25,7 @@ Le tableau suivant indique où chaque expérience est disponible.
 | Real-Time CDP | Disponible maintenant | Bientôt disponible |
 | Adobe Journey Optimizer | Disponible maintenant | Bientôt disponible |
 | Adobe Journey Optimizer B2B Edition | Disponible maintenant | Bientôt disponible |
+| Adobe Campaign v8 | Disponible maintenant | Disponible maintenant |
 | Customer Journey Analytics | Disponible maintenant | Disponible maintenant |
 | Customer Journey Analytics B2B edition | Disponible maintenant | Disponible maintenant |
 | Content Analytics | Disponible maintenant | Disponible maintenant |
@@ -226,7 +227,7 @@ Utilisez le bouton d’affichage pour basculer entre les dispositions de grille 
 
 ### Connexion à un serveur {#server}
 
-L’intégration du serveur a connecte le Module de conversation des collaborateurs à des outils et services externes, tels que Adobe Journey Optimizer, Real-Time CDP, Target et Workfront.
+L’intégration du serveur a connecte le Module de conversation Coworker à des outils et services externes, tels que Adobe Journey Optimizer, Adobe Campaign v8, Real-Time CDP, Target et Workfront.
 
 1. Accédez à **[!UICONTROL Personnalisations]** > **[!UICONTROL Utilisateur]** > **[!UICONTROL Intégrations]**
 
