@@ -4,16 +4,177 @@ title: Notes de mise à jour de CX Enterprise Coworker pour les équipes
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: bb309a69ffd855e0b7ac4d6a722a2ddf8850c9d8
+source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
 workflow-type: tm+mt
-source-wordcount: '4892'
+source-wordcount: '6232'
 ht-degree: 0%
 ---
 # Notes de mise à jour d’Adobe CX Enterprise Coworker pour les équipes {#release-notes}
 
 Les mises à jour de Coworker for Teams fonctionnent sur un modèle de diffusion continu qui permet une approche plus évolutive et plus progressive du déploiement des fonctionnalités.
 
-## Novembre 2026 {#nov-2026}
+## Novembre 2026 {#nov-2026}
+
+**Date de publication : 25 novembre 2026**
+
+* Suivez la progression étape par étape de l’assistant directement dans votre conversation
+* Consulter l&#39;historique de progression complet pendant que l&#39;assistant travaille
+* Ouvrir les aperçus des conversations directement sur le tableau de campagne
+* Les conversations conservent votre position de lecture lorsque les aperçus sont redimensionnés
+* Les mises à jour de progression correspondent à la taille du texte de votre conversation
+* Charger des documents de marque plus volumineux sans les incorporer dans des messages
+* Voir progression du chargement et annuler les fichiers avant la fin du chargement
+* Choisir des fichiers de remplacement lorsqu’un chargement ne peut pas être terminé
+* Continuer les téléchargements de fichiers demandés sans perdre la place de votre conversation
+* Télécharger les fichiers précédemment chargés directement à partir de l’historique des conversations
+* Prévisualiser les documents et feuilles de calcul chargés à partir du tableau de campagne
+* Supprimer des fichiers d’un panorama sans supprimer les originaux stockés
+* Ajoutez des images à votre kit de marque et prévisualisez-les en taille réelle
+* Les images de marque nouvellement enregistrées restent visibles pendant l’actualisation des détails
+* Supprimer les logos indésirables de la marque après avoir confirmé votre choix
+* Le cas échéant, les descriptions des images des réseaux sociaux sont désormais enregistrées avec votre brouillon
+* Déplacer des sections d’e-mail entre les dispositions avec des commentaires de position de dépôt plus clairs
+* Annulation de l’envoi d’un e-mail pour restaurer les contrôles de modification sans déplacer le contenu
+* Des suggestions d’invites spécifiques à l’événement apparaissent avant les idées de tendance
+* Les réponses à choix multiples sont plus faciles à lire dans les deux thèmes
+* Les titres et descriptions des idées de campagne suivent la langue sélectionnée
+* La configuration de l&#39;expéditeur suggère des détails de réponse tout en conservant vos modifications
+* Obtention d&#39;une aide accessible à partir du clavier en regard des champs de configuration de l&#39;expéditeur
+* Les erreurs de configuration de l’expéditeur expliquent si l’enregistrement ou l’activation nécessite une attention particulière
+* Les étapes de configuration de l’expéditeur s’adaptent plus facilement sur des écrans plus petits
+
+**Date de publication : 19 novembre 2026**
+
+* Prévisualisez facilement des modèles de campagne et créez des campagnes à partir de votre téléphone
+* Pincer pour zoomer sur les e-mails mobiles tout en conservant le redimensionnement tactile
+* Les noms des fichiers joints restent lisibles sans déborder d’écrans étroits
+* Les conversations suivent les nouvelles réponses sans interrompre la lecture des messages précédents
+* La progression de la campagne reste visible pendant que la génération du contenu social se termine.
+* Les aperçus des audiences sociales affichent la progression du chargement jusqu’à la réception des détails
+* La révision du lancement affiche vos dernières modifications de publications sociales enregistrées
+* Les libellés des workflows sociaux s’encapsulent correctement à côté de leurs icônes de canal
+* Les paramètres et les workflows de campagne utilisent des icônes cohérentes et reconnaissables
+* Le nettoyage de l’audience échantillon évite les tentatives répétées et conserve les modifications sans rapport
+* Les téléchargements de Campaign utilisent le nom de votre identité de marque
+* Les cartes de marque donnent la priorité aux logos et sont restaurées lorsque le chargement des images échoue
+* La modification d’images s’arrête en toute sécurité lorsque son éditeur d’origine se ferme
+* Le cas échéant, modifiez les descriptions des images d’e-mail ou marquez les images comme décoratives
+* Le cas échéant, essayez les descriptions d’images des réseaux sociaux sans enregistrer ni publier
+* La configuration de l’entreprise remplit les suggestions de site web même lorsque les détails du compte arrivent plus tard
+* Les conseils relatifs au profil professionnel indiquent si un kit de marque est disponible
+* Les comptes personnels ne voient plus les options de changement d’organisation indisponibles
+* L’aide ouvre la documentation actuelle de Collègue pour les équipes .
+* Les suggestions de campagnes Adobe MAX obsolètes ont été supprimées
+
+**Date de publication : 11 novembre 2026**
+
+* Modifier le kit de marque d’une campagne directement dans les paramètres de la campagne
+* Confirmez les modifications de marque avant de les appliquer au contenu nouvellement généré
+* Consulter les détails de l’audience sociale sans quitter votre conversation
+* Les versions antérieures des publications sur les réseaux sociaux restent compactes jusqu’à ce que vous les développiez
+* Les aperçus de campagne affichent systématiquement le nom de votre identité de marque
+* Le changement d’organisation vous permet de conserver la même version de l’application
+
+**Date de publication : 10 novembre 2026**
+
+* Ajuster les sujets d’e-mail, les pré-titres et le corps du texte suggérés avant application
+* Basculer entre les suggestions sans perdre vos modifications de brouillon
+* Les suggestions vides ne peuvent pas remplacer le contenu de votre e-mail existant
+* Les sujets et pré-titres suggérés restent sur une seule ligne
+* Les suggestions de corps d’e-mail conservent les sauts de ligne et le texte littéral
+* Les contrôles d’édition d’email restent alignés lorsque les aperçus sont redimensionnés ou rouverts
+* Les menus d’action d’e-mail s’ouvrent sans déplacement ni habillage inattendu
+* Les nouveaux tableaux de campagne présentent les ressources existantes avant de mettre en évidence les mises à jour entrantes
+* Les conversations mobiles continuent de suivre les nouvelles réponses jusqu’à ce que vous faites défiler la page
+* Revenir au dernier message de l’historique des conversations précédent
+* Les messages sont réessayés une fois lorsqu&#39;un délai de diffusion a empêché le traitement
+* Ouvrez les modèles d’e-mail directement à partir des lignes du tableau ou par nom sur un mobile.
+* Les tableaux de modèles s’adaptent à l’écran tout en maintenant les actions à portée de main
+* Les erreurs de chargement du modèle expliquent le problème et la reprise de l’offre
+* Les modèles supprimés affichent un avertissement clair au lieu de prévisualisations vides
+* Les aperçus de brouillons sociaux affichent les noms de marque enregistrés et les logos non recadrés
+* Les choix de langue de Campaign reconnaissent les paramètres enregistrés et la langue de votre application
+* La configuration de l’entreprise suggère votre site web à partir de l’e-mail de travail
+* Les aperçus d’images préparés localement peuvent s’afficher dans votre navigateur
+
+**Date de publication : 9 novembre 2026**
+
+* Modifier les publications des réseaux sociaux à côté de votre conversation avec une action Fermer claire
+* Modifier les brouillons de réseaux sociaux liés à une campagne avant les lancements de votre campagne
+* Parcourir les variantes de publication sans modifier votre sélection
+* Terminez d’enregistrer les modifications apportées aux réseaux sociaux avant de changer de conversation ou de fermer les aperçus
+* Les enregistrements ayant échoué permettent de conserver vos modifications pour une nouvelle tentative
+* Fermez l’éditeur de réseaux sociaux avec la touche Échap sur les plus petits écrans
+* Les brouillons de réseaux sociaux uniques s’intègrent plus facilement dans les conversations
+* Les conseils de lancement suivent la langue sélectionnée de manière plus cohérente
+* Les contrôles des campagnes mobiles restent hors de portée lors de la révision du lancement.
+* Retour des tableaux de campagne à la page et à l’onglet d’origine
+* Les résumés des campagnes affichent les audiences sans libellé d’exemple redondant
+
+**Date de publication : 8 novembre 2026**
+
+* Modifier des brouillons de réseaux sociaux non liés directement à partir de conversations et de ressources de campagne
+* L’édition sociale s’ouvre à côté des conversations avec une action Fermer claire
+* Sous-titres et hashtags sur les réseaux sociaux enregistrés lorsque vous quittez le champ
+* Parcourir les variantes des réseaux sociaux sans modifier celle sélectionnée pour publication
+* Les modifications des réseaux sociaux en attente terminent l’enregistrement avant de quitter l’éditeur
+* Modifier les brouillons de réseaux sociaux liés à un workflow avant le lancement de votre campagne
+* Les aperçus de campagne conservent les variantes sociales sélectionnées pour la publication
+* Les aperçus des images des réseaux sociaux s’adaptent plus facilement à leur espace disponible
+* Les brouillons de réseaux sociaux utilisent un aperçu plus petit dans les conversations
+* Annuler le chargement d’Adobe Express sans perdre votre place
+* Les variantes sociales à plateforme unique n’affichent plus d’onglets de canal inutiles
+* Voir les détails des abonnés du réseau social regroupés par compte et plateforme
+* Les mises à jour ultérieures des audiences sociales restent ensemble dans votre conversation
+* Les aperçus de chargement sur les réseaux sociaux ne s’affichent que pendant la génération du contenu
+* Les aperçus de chargement social restent sur une ligne sur des écrans plus petits
+* Connecter les comptes sociaux manquants directement à partir de votre conversation
+* Connecter des comptes Instagram éligibles via la connexion Facebook
+* Les autorisations Instagram manquantes expliquent ce qui est autorisé lors de la reconnexion
+* Retourner à la bonne conversation après la connexion des comptes sociaux
+* Examinez le contenu social, les comptes et les plannings ensemble avant le lancement
+* Choisissez un lancement immédiat ou planifiez des campagnes sociales pour plus tard.
+* L’annulation des modifications de planning conserve vos paramètres précédemment enregistrés
+* Les comptes sociaux connectés vous permettent d’accéder directement à la révision du lancement
+* La révision du lancement s’ouvre sans faire clignoter brièvement l’écran de configuration de la connexion
+* Les avertissements de lancement indiquent des raisons claires sans répéter le même message
+* Les campagnes lancées avec succès ouvrent automatiquement Insights
+* Ouvrir le tableau de campagne directement à partir des conversations mobiles
+* La disponibilité de Launch utilise votre emplacement de connexion actuel
+* Choisissez les dates, heures et fuseaux horaires directement dans les conversations
+* Les requêtes de planification expliquent lorsqu’une date ultérieure est requise
+* Le cas échéant, arrêtez une réponse et consultez son statut arrêté .
+* Les conversations rouvertes conservent les avis pour les réponses arrêtées
+* Les conversations récentes restent stables lors du changement entre les conversations
+* Ouvrir une conversation vous conduit à son dernier message
+* Les points forts du panorama de campagnes permettent d’introduire de nouvelles campagnes sans relire d’anciennes opérations
+* Le tableau est mis en surbrillance pendant que le chat mobile couvre le tableau
+* La navigation mobile affiche la section que vous avez sélectionnée
+* Quitter un panorama de campagne vous ramène à l’endroit où vous avez commencé
+* L’en-tête des idées de campagne s’adapte plus facilement aux téléphones
+* Joindre des fichiers allant jusqu’à 12 Mo aux conversations de campagne
+* Les aperçus d’e-mail et les conceptions enregistrées conservent leur arrière-plan d’origine
+* Les contrôles de formatage des emails restent alignés lors du défilement et du redimensionnement
+* Continuer à travailler pendant le traitement des imports de contacts de suppression
+* Demande d&#39;import de contacts surdimensionnés avant le chargement des 3 000 premières lignes
+* Actualiser les contacts supprimés sans soumettre à nouveau une importation incertaine
+* La configuration du domaine se souvient lorsque vous confirmez l’ajout d’enregistrements DNS
+* Télécharger des enregistrements DNS sous la forme d’un fichier texte convivial pour le registraire
+* La configuration de l’expéditeur empêche les adresses e-mail en double sur plusieurs domaines
+* Changement d’organisations à partir de votre profil en mode autonome
+* Nommez les nouveaux espaces de travail et renommez-les lorsque les plans changent
+* La création de Workspace affiche la progression et vous avertit lorsqu’elle est prête
+* Rechercher des membres d&#39;organisation éligibles lors de l&#39;ajout de coéquipiers aux espaces de travail
+* Team Management affiche les noms des membres au lieu des identifiants de compte
+* Les formulaires Workspace sont envoyés avec Entrée et affichent des résultats vides plus clairs
+* Choisir uniquement les langues prises en charge par l’application
+* Les dates et heures des informations suivent la langue sélectionnée
+* Les graphiques d’informations comportent des libellés, des info-bulles et des statuts de campagne plus clairs
+* Les indicateurs d’utilisation s’affichent de manière cohérente dans les discussions, les paramètres et la révision du lancement
+* Les erreurs expliquent ce qui s’est passé et offrent des actions de récupération plus claires
+* Récupérer une session expirée sans perdre votre page d’origine
+* L’administration d’évaluation indique quand les utilisateurs ont accepté le consentement
+* Les compétences dont les états sont vides utilisent le libellé Collègue actuel pour les équipes
 
 **Date de publication : 3 novembre 2026**
 
