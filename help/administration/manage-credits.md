@@ -1,0 +1,158 @@
+---
+title: Gérer les crédits dans un collègue
+description: Découvrez comment afficher l’utilisation du crédit, définir des limites de crédit mensuelles pour les utilisateurs et utilisatrices et comprendre les alertes dans Adobe CX Enterprise Coworker. Surveillez la consommation et contrôlez les dépenses de votre entreprise.
+last-substantial-update: '2026-12-02T00:00:00.000Z'
+level: Beginner
+role: Admin
+hide: true
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+workflow-type: tm+mt
+source-wordcount: '1131'
+ht-degree: 0%
+---
+<!--
+DRAFT. Sources: product demo transcript and the Monetization PRD (December release).
+Remove this comment and all FLAG and TODO comments before commit.
+
+OUT OF SCOPE FOR THIS PAGE (internal, later phases, or hidden at the December release):
+rate card and tiers, credits by action, flat 25 credits per prompt, limits for user groups,
+agent limits and human-vs-agent split, request-more-credits flow, audit of limit changes,
+org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them until they ship.
+-->
+# Gérer les crédits dans Coworker {#manage-credits}
+
+Utilisez la gestion du crédit dans Adobe CX Enterprise Coworker pour voir combien de crédits votre organisation et chaque utilisateur dépensent, et pour définir des limites de crédit mensuelles pour les utilisateurs. Les limites de crédit vous aident à maintenir l’utilisation des collègues dans votre licence.
+
+>[!NOTE]
+>
+>La gestion du crédit se déploie progressivement. Si vous ne voyez pas les **[!UICONTROL crédits]** dans les **[!UICONTROL paramètres d’administration]**, votre organisation ne les a pas encore.
+
+<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
+
+## Avant de commencer {#before-you-begin}
+
+Vous devez être un administrateur de collègues pour afficher l&#39;utilisation du crédit ou définir des limites de crédit. Vous n’avez pas besoin de licence Adobe Experience Platform pour utiliser la gestion du crédit.
+
+* Votre entreprise doit disposer d’une licence de collaborateur qui inclut des crédits.
+* Vous devez être **[!UICONTROL administrateur système]** pour votre organisation ou **[!UICONTROL administrateur de produit]** sur [!DNL Adobe Experience Platform] dans [!DNL Adobe Admin Console]. Pour plus d&#39;informations, consultez [Contrôle d&#39;accès pour Coworker](./access-control.md#add-coworker-admins).
+
+Les utilisateurs qui ne sont pas administrateurs ne voient pas les **[!UICONTROL paramètres d&#39;administration]**.
+
+## Fonctionnement de la gestion du crédit {#how-credits-work}
+
+Chaque organisation dispose d&#39;un nombre total de crédits de licence pour la période de son contrat. Un collègue utilise les crédits comme tout le monde les utilise. La gestion du crédit offre aux administrateurs les contrôles suivants :
+
+* **Visibilité :** Affichez les crédits sous licence, consommés et disponibles pour votre organisation, l’utilisation au fil du temps et l’utilisation pour chaque utilisateur.
+* **Limites :** définissez une limite de crédit mensuelle pour chaque utilisateur.
+* **Alertes :** Les utilisateurs et les administrateurs reçoivent des notifications lorsque l’utilisation approche d’une limite.
+* **Application :** lorsqu’un utilisateur atteint une limite, Coworker bloque les nouvelles invites de cet utilisateur jusqu’à ce que la limite soit réinitialisée ou que vous l’augmentiez.
+
+Les limites sont désactivées par défaut. Tant que vous n’avez pas défini de limite, rien ne change pour vos utilisateurs. Les limites de crédit s’appliquent aux utilisateurs individuels. Les limites des groupes d’utilisateurs ne sont pas encore disponibles.
+
+## Ouvrir la gestion du crédit {#open-credit-management}
+
+1. Ouvrez l’expérience Collègue . Pour obtenir des instructions, voir [Connexion à un collègue](/help/chat/ui-guide.md#sign-in).
+1. Ouvrez le menu du profil et sélectionnez **[!UICONTROL Paramètres d’administration]**.
+1. Select **[!UICONTROL Crédits]**.
+
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+
+<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+
+## Afficher l’utilisation du crédit {#view-credit-usage}
+
+Utilisez la vue d’utilisation pour surveiller la consommation pour votre organisation et pour chaque utilisateur. Les données d’utilisation sont actualisées dans les quatre heures, de sorte que l’activité récente peut ne pas encore apparaître.
+
+1. Ouvrez la gestion du crédit. Pour obtenir des instructions, voir [Ouvrir la gestion du crédit](#open-credit-management).
+1. Consultez le résumé de l’organisation qui indique :
+
+   * **[!UICONTROL Sous licence] :** Les crédits inclus dans votre contrat.
+   * **[!UICONTROL Consommé]:** Les crédits Coworker utilisés par votre organisation.
+   * **[!UICONTROL Disponible]:** Les crédits restants (sous licence moins consommés).
+   * **[!UICONTROL Utilisation %]:** Part de crédits sous licence que vous avez utilisée.
+   * **Période du contrat :** Les dates de début et de fin de votre contrat.
+
+   Les crédits consommés sont réinitialisés à l’anniversaire de la date de début de votre licence. Les crédits inutilisés ne sont pas reportés.
+
+   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+
+1. Examinez l’utilisation du crédit au fil du temps. Basculez entre les vues mensuelles et cumulatives et choisissez une période de 3, 6 ou 12 mois, ou une plage personnalisée. La vue cumulée affiche une ligne de crédits sous licence, ce qui vous permet de voir si vous respectez votre contrat.
+
+   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+
+1. Consultez le tableau des utilisateurs pour voir le nombre de crédits que chaque utilisateur a utilisés ce mois-ci, sa limite et le pourcentage de sa limite utilisée. Vous pouvez rechercher, trier et filtrer le tableau, puis l’exporter au format CSV. Le tableau indique la date de la dernière mise à jour des données.
+
+   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+
+   <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+>[!NOTE]
+>
+>Les crédits affichés dans Coworker comptent uniquement les crédits Coworker. Le total des crédits AI dans l’utilisation de licence [!DNL Adobe Experience Platform] inclut également les crédits d’autres agents, tels que ceux de [!DNL Adobe Experience Manager]. Les deux chiffres diffèrent pour cette raison.
+
+## Définir des limites de crédit mensuelles {#set-credit-limits}
+
+Définissez une limite de crédit mensuelle pour contrôler le nombre de crédits que chaque utilisateur peut dépenser. Vous pouvez définir des limites pour un utilisateur, une sélection d’utilisateurs ou toutes les personnes répertoriées. Les limites sont réinitialisées au début de chaque mois civil (UTC), quelle que soit la période de votre contrat.
+
+1. Ouvrez la gestion du crédit. Pour obtenir des instructions, voir [Ouvrir la gestion du crédit](#open-credit-management).
+1. Ouvrez la liste des utilisateurs.
+
+   La liste comprend les utilisateurs et les comptes (de service) techniques ayant accès à Coworker. Les utilisateurs bloqués par Coworker ne sont pas éligibles et ne reçoivent pas de crédits.
+
+   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+
+1. Select un ou plusieurs utilisateurs. Si votre organisation compte de nombreux utilisateurs, utilisez la recherche ou les filtres pour les trouver.
+1. Select **[!UICONTROL Définissez une limite]**, puis choisissez l&#39;une des options suivantes :
+
+   * **[!UICONTROL Limite suggérée] :** Un collègue calcule une limite mensuelle pour chaque utilisateur. Pour plus d&#39;informations, consultez [Comment la limite suggérée est calculée](#suggested-limit).
+   * **[!UICONTROL Limite personnalisée] :** Entrez le nombre de crédits que les utilisateurs sélectionnés peuvent dépenser chaque mois. Par exemple, saisissez 100 pour limiter 50 utilisateurs sélectionnés à 100 crédits par mois chacun. Saisissez 0 pour permettre à l&#39;utilisateur d&#39;ouvrir Coworker mais en l&#39;empêchant d&#39;envoyer des invites.
+   * **[!UICONTROL Aucune limite] :** exempter les utilisateurs sélectionnés de la limite. Leur utilisation fait toujours l’objet d’un suivi. Utilisez cette option pour les utilisateurs qui ont besoin d’explorer ce que peut faire un collègue, comme les cadres ou les administrateurs.
+
+   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
+
+1. Examinez le résumé de votre sélection.
+1. Sélectionnez **[!UICONTROL Appliquer]**.
+
+   La liste des utilisateurs affiche la limite mensuelle pour chaque utilisateur sélectionné. Les nouveaux utilisateurs reçoivent la limite par défaut à partir de leur première utilisation, si vous en définissez une.
+
+   <!-- TODO: Add screenshot of the limit options and review summary. -->
+
+### Méthode de calcul de la limite suggérée {#suggested-limit}
+
+La limite suggérée divise les crédits disponibles chaque mois par le nombre d’utilisateurs éligibles et arrondit le résultat à la centaine de crédits la plus proche. Les crédits disponibles chaque mois correspondent aux crédits restants pour la période contractuelle en cours divisés par les mois restants du contrat. Les utilisateurs éligibles sont les utilisateurs qui ont accès à Coworker et ne sont pas exemptés. Un collègue recalcule la suggestion lors du renouvellement de votre contrat.
+
+<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+
+## Comprendre les alertes et les limites {#alerts-and-enforcement}
+
+Un collègue avertit les utilisateurs et les administrateurs lorsque l’utilisation approche d’une limite mensuelle et il applique la limite lorsqu’un utilisateur ou une utilisatrice l’atteint. Les alertes ne démarrent qu’après avoir défini une limite.
+
+| Utilisation | Ce que voient les utilisateurs | Ce que les administrateurs reçoivent |
+| --- | --- | --- |
+| 80 % ou 90 % de la limite | Un avertissement au-dessus de la barre d’invite et une notification, une fois par seuil chaque mois. | Lorsque le premier utilisateur de votre organisation atteint 80 %, les administrateurs et administratrices reçoivent une notification immédiate. Les utilisateurs ultérieurs s’affichent dans un résumé hebdomadaire. |
+| 100 % de la limite | Les nouvelles invites sont bloquées. La barre d’invite est désactivée et un message indique qui contacter. | Le résumé hebdomadaire inclut les utilisateurs qui ont atteint leur limite. |
+
+Gardez à l’esprit les éléments suivants :
+
+* Une invite qui a déjà commencé se termine toujours, même si elle fait passer la limite à l’utilisateur. Un collègue vérifie la limite avant le début de chaque invite.
+* Un bloc peut prendre effet jusqu’à 20 minutes après qu’un utilisateur ou une utilisatrice dépasse sa limite.
+* Le résumé hebdomadaire est envoyé le lundi à 09:00 UTC. Il indique le nombre d’utilisateurs à 80 % ou plus de leur limite et le nombre à 100 %, sans nom individuel. Vous ne pouvez pas changer le jour ou l&#39;heure.
+* Les notifications sont envoyées aux canaux que chaque personne a sélectionnés dans ses préférences. Les utilisateurs et les administrateurs ne reçoivent pas d’e-mail dédié.
+* Les alertes au niveau de l’organisation, par exemple lorsque l’ensemble de l’organisation atteint 80 % de ses crédits sous licence, ne sont pas encore disponibles.
+
+<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
+
+Lorsqu’un utilisateur est bloqué, il peut ouvrir une boîte de dialogue qui répertorie les administrateurs de votre organisation avec leurs noms et adresses e-mail. Pour permettre à l&#39;utilisateur de continuer, [augmentez ou supprimez sa limite mensuelle](#set-credit-limits).
+
+<!-- FLAG: Confirm that raising or removing the limit takes effect immediately (PRD notes up to 20 minutes of lead time for enforcement). -->
+
+## Plus d’aide sur cette rubrique {#more-help}
+
+* [Contrôle d’accès pour Coworker](./access-control.md)
+* [Événements de collaborateur d’audit](./audit.md)
