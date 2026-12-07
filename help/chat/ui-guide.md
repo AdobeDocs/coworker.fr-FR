@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 4%
 ---
 # Prise en main du chat des collègues {#ui-guide}
@@ -41,7 +41,7 @@ Le tableau suivant indique où chaque expérience est disponible.
 
 Connectez-vous à [!DNL Coworker] à l’aide de vos informations d’identification Adobe.
 
-1. [Connectez-vous](https://experienceleague.adobe.com/fr/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) à CX Enterprise à l’aide de votre Adobe ID.
+1. [Connectez-vous](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise) à CX Enterprise à l’aide de votre Adobe ID.
 
    Après vous être connecté, vous pouvez ouvrir [!DNL Coworker] à partir du menu de l’application [!DNL CX Enterprise] ou à l’aide d’un lien direct :
 
@@ -53,7 +53,7 @@ Connectez-vous à [!DNL Coworker] à l’aide de vos informations d’identifica
 
 ## En savoir plus sur les principes de base du chat des collègues
 
->[!VIDEO](https://video.tv.adobe.com/v/3498569?captions=fre_fr&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## Spécifier les préférences de vos collègues {#preferences}
 
@@ -64,7 +64,7 @@ En bas à gauche de l’interface, vous pouvez spécifier les options et les pr�
 | Paramètre / option | Cas d’usage |
 | --- | --- |
 | Nom et adresse e-mail du compte | Confirmez le compte Adobe avec lequel vous êtes connecté. |
-| **[!UICONTROL Notifications]** (icône représentant une cloche) | Affichez vos [notifications](https://experienceleague.adobe.com/fr/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
+| **[!UICONTROL Notifications]** (icône représentant une cloche) | Affichez vos [notifications](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud). |
 | **[!UICONTROL Thème]** | Basculez entre les thèmes Clair et Sombre. |
 | **[!UICONTROL Paramètres de l&#39;application]** | Affichez les détails du compte et les paramètres de l’espace de travail. |
 | **[!UICONTROL Préférences]** | Ouvrez votre compte [préférences](https://experienceleague.adobe.com/fr/docs/core-services/interface/features/account-preferences). La flèche indique que la page s’ouvre en dehors de Coworker. |
@@ -107,7 +107,7 @@ Pour poser une question à Coworker :
 1. [Ouvrir un collègue](#sign-in).
 1. Effectuez l’une des opérations suivantes :
 
-   * Sélectionnez une invite sous **[!UICONTROL Suggérée pour vous]**. La discussion avec les collègues l’ajoute à la zone de saisie, où vous pouvez le modifier.
+   * Select une invite sous **[!UICONTROL Suggérée pour vous]**. La discussion avec les collègues l’ajoute à la zone de saisie, où vous pouvez le modifier.
    * Saisissez votre propre demande dans la zone **[!UICONTROL Demander à un collègue]**.
 
 1. (Facultatif) Ajoutez du contexte, choisissez la manière dont le Module de conversation des collègues répond ou dictez votre message. Voir [Ajouter du contexte et choisir un style de réponse](#input-options).
@@ -221,7 +221,7 @@ Les compétences sont des fonctionnalités spécialisées que le Module de conve
 1. Dans l’onglet **[!UICONTROL Compétences]**, cliquez sur **[!UICONTROL Ajouter des compétences]** pour installer des compétences à partir d’une nouvelle source.
 1. Saisissez un nom dans **[!UICONTROL Rechercher]** pour trouver une compétence.
 Utilisez le bouton d’affichage pour basculer entre les dispositions de grille et de liste.
-1. Sélectionnez une compétence pour voir le plug-in auquel il appartient, quand le Chat des collègues l’utilise, et les fichiers qu’il inclut.
+1. Select une compétence pour voir le plug-in auquel il appartient, quand Coworker Chat l&#39;utilise, et les fichiers qu&#39;il inclut.
 
 1. (Facultatif) Cliquez sur **[!UICONTROL Afficher le fichier SKILL.md]** pour lire la définition complète de la compétence, ou cliquez sur **[!UICONTROL Supprimer le Source]** pour désinstaller la compétence.
 
@@ -264,10 +264,12 @@ Un plug-in regroupe les compétences et les serveurs afin que vous puissiez les 
 
 ### Gestion de la mémoire
 
-La mémoire permet au Module de conversation des collègues de mémoriser vos préférences dans les conversations, afin que les réponses restent pertinentes au fil du temps. Utilisez l’onglet **[!UICONTROL Mémoire]** pour contrôler ce qu’il conserve.
+Demandez explicitement au Chat des collègues de se souvenir des préférences professionnelles prises en charge et des valeurs par défaut de travail. Mon collègue applique automatiquement les préférences enregistrées lorsque cela est pertinent dans des conversations ultérieures.
 
-1. Cliquez sur **[!UICONTROL Mémoire]** sur la page Personnalisations.
-1. Activer **[!UICONTROL Activer la mémoire]**. Désactivez-le pour empêcher le Module de conversation des collègues de se souvenir d’une session à l’autre.
-1. Sous **[!UICONTROL Préférences stockées]**, passez en revue ce que la conversation avec le collègue a enregistré. Vous pouvez modifier, supprimer ou inspecter chaque entrée, et filtrer les entrées par catégorie.
-1. Utilisez **[!UICONTROL Historique des mémoires enregistrées]** pour afficher une chronologie des modifications apportées à vos mémoires.
+Accédez à **[!UICONTROL Personnalisations]** > **[!UICONTROL Mémoire]** pour afficher les mémoires enregistrées, les supprimer ou désactiver la mémoire au niveau de l’utilisateur.
 
+Pour modifier une préférence, demandez à Chat Coworker de la mettre à jour dans le chat.
+
+Pour obtenir des exemples pris en charge et les limites de l&#39;étendue, consultez [Mémoire dans Coworker](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

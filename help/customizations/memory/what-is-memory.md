@@ -1,145 +1,94 @@
 ---
-title: Mémoire des collègues - Personnaliser l’IA pour des workflows plus productifs
-description: Découvrez comment la mémoire CX de Coworker permet de personnaliser les interactions de l’IA en mémorisant les préférences, les styles de travail et les valeurs par défaut des rapports dans les conversations.
+title: Mémoire de collègue
+description: Découvrez les préférences prises en charge dans la mémoire de collègue et leur utilisation dans les conversations. Explorez les valeurs par défaut de travail, les styles de réponse et les limites de la portée de la mémoire.
 role: User, Developer
 level: Beginner, Intermediate
-doc-type: Feature Video
-duration: 201
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: dbee38135a5491fd21b65fdbb70ba60d949d7560
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 1%
+source-wordcount: '677'
+ht-degree: 0%
 ---
 
-# Mémoire [!DNL Coworker] : personnaliser l’IA pour des workflows plus productifs
+# Mémoire dans un collègue
 
-La mémoire [!DNL Coworker] permet de créer des interactions plus cohérentes, efficaces et personnalisées en mémorisant les préférences, les corrections et les styles de travail qui comptent le plus pour votre travail.
+Utilisez la mémoire dans Adobe CX Enterprise Coworker pour enregistrer les préférences professionnelles prises en charge et les valeurs par défaut de travail dans les conversations. Demandez explicitement à votre collègue de se souvenir d’une préférence afin de ne pas avoir à la répéter.
 
-Au lieu de répéter les mêmes instructions chaque fois que vous démarrez une nouvelle conversation, Memory permet à Coworker de transférer les informations sélectionnées entre les sessions, ce qui permet de fournir des réponses plus rapides et plus pertinentes.
+Un collègue applique automatiquement les préférences enregistrées lorsqu’elles sont pertinentes pour une conversation ultérieure. Il ne crée pas automatiquement des souvenirs à partir d&#39;habitudes déduites ou d&#39;une conversation ordinaire.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503668/?captions=fre_fr&learn=on&enablevpops)
+<!-- Publication review: Target release is December 16, 2026, for all Coworker customers. Coordinate publication with the release. Capacity limits remain unconfirmed. -->
 
-## Compréhension de la mémoire
+## Préférences prises en charge {#understanding-memory}
 
-La mémoire est conçue pour conserver des informations utiles dans les conversations, notamment :
+Enregistrez les préférences dans ces quatre groupes. Chaque exemple demande explicitement une préférence pour une utilisation ultérieure.
 
-- Formats de réponse préférés
-- Styles de travail et préférences de communication
-- Terminologie commerciale
-- Contexte professionnel
-- Paramètres par défaut des rapports et préférences analytiques
-- Paramètres de fuseau horaire
+| Groupe de préférences | Contenu pris en charge | Exemple de requête |
+| --- | --- | --- |
+| Rôle et identité | Rôle professionnel, intitulé de la fonction, équipe ou nom préféré. | Rappelez-vous que je suis un stratège en marketing. |
+| Contexte de travail / Valeurs par défaut | Espace de travail par défaut, sandbox, jeu de données, vue de données, suite de rapports, environnement ou fuseau horaire, ainsi que les préférences de création de rapports. | Rappelez-vous que mon fuseau horaire par défaut est America/Denver. |
+| Style de réponse/interaction | Ton, concision, détails explicatifs ou structure de réponse. | Donnez-moi toujours un bref aperçu avant d’obtenir une explication détaillée. |
+| Formatage de la sortie et des artefacts | Format de diffusion préféré (tableau, graphique ou fichier, par exemple). | N’oubliez pas que je préfère les résultats dans un tableau. |
 
-Par exemple, si vous préférez toujours des réponses concises à puces ou si vous utilisez une terminologie spécifique pour les objets métier, Coworker peut se souvenir de ces préférences et les appliquer automatiquement dans les conversations futures.
+Le rôle et l’identité couvrent le contexte professionnel, et non les informations personnelles illimitées.
 
-## Mémoire ou historique des conversations
+## Enregistrer une préférence {#storing-preferences-in-memory}
 
-La mémoire et l’historique des conversations ont des objectifs différents.
+Indiquez la préférence que vous souhaitez que Coworker conserve, plutôt que de supposer qu’il apprendra d’un commentaire de passage.
 
-### Historique des conversations
+1. Demandez à votre collègue de se souvenir d’une préférence prise en charge, telle que votre sandbox par défaut ou votre format de sortie préféré.
+1. Consultez la carte de confirmation ou la notification dans le chat lorsque Coworker enregistre, met à jour ou supprime une mémoire.
 
-L’historique des conversations vous permet d’effectuer les opérations suivantes :
+Un collègue évalue si une préférence demandée est valide avant de l’enregistrer.
 
-- Retour aux conversations précédentes
-- Consulter les discussions précédentes
-- Référencer les interactions passées
+## Contenu de mémoire non pris en charge {#unsupported-memory-content}
 
-### Mémoire
+Une requête explicite ne développe pas ce que la mémoire prend en charge. Le contenu suivant ne relève pas de la portée de la mémoire de cette version :
 
-La mémoire permet à Coworker de :
+| Contenu | Exemple |
+| --- | --- |
+| Règles commerciales ou logique | Une définition commerciale de la résiliation correspond à 90 jours d’inactivité. |
+| Glossaire ou mappages terminologiques | Mappage des commandes en ligne à une mesure d’analyse spécifique. |
+| Workflows ou procédures réutilisables | Procédure permanente de préparation et de publication d’un rapport de campagne. |
 
-- Conserver les préférences sélectionnées
-- Appliquer les corrections enregistrées
-- Personnaliser les interactions futures
-- Amélioration de la cohérence entre les sessions
+Conservez les valeurs par défaut de travail distinctes de la signification commerciale. Une vue de données par défaut identifie l’endroit où vous travaillez généralement. Il ne définit pas de mesure, de calcul ni de mappage terminologique.
 
-La mémoire est une couche de personnalisation, pas un enregistrement de chaque conversation.
+## Préférences enregistrées dans les conversations {#saved-preferences-in-conversations}
 
-## Mémoire ou contexte commercial
+Un collègue applique les préférences enregistrées lorsqu’elles sont pertinentes. Toutes les préférences n’affectent pas toutes les réponses.
 
-La mémoire ne doit pas être confondue avec le contexte commercial.
+Par exemple, enregistrez votre vue de données par défaut et votre préférence pour les tableaux. Lors d’une conversation Analytics ultérieure, mes collègues peuvent utiliser ces préférences lors de la sélection du contexte de travail et de la présentation des résultats.
 
-### Contexte commercial
+Cet exemple couvre la vue de données par défaut et le format de présentation, et non un calcul commercial ou une définition de mesure enregistrée.
 
-Contexte commercial Fonde le collaborateur sur des informations organisationnelles telles que :
+Vous pouvez également demander des préférences de création de rapports pour les jeux de données, les suites de rapports, les dimensions et les filtres. Le collaborateur évalue si chaque préférence demandée est valide. Ces préférences n’étendent pas la portée de la mémoire aux règles métier ou aux mappages terminologiques.
 
-- Données d’entreprise
-- Politiques
-- Cadres de gouvernance
-- Systèmes d’entreprise connectés
+## Gérer vos souvenirs {#managing-memory}
 
-### Mémoire
+Gérez les mémoires au niveau de l’utilisateur. Accédez à **[!UICONTROL Personnalisations]** > **[!UICONTROL Mémoire]** pour afficher les mémoires enregistrées, les supprimer ou désactiver la mémoire.
 
-La mémoire est centrée sur l’utilisateur individuel et ses préférences.
+Pour modifier une préférence enregistrée, demandez à un collègue de la mettre à jour dans la conversation. Par exemple, rappelez-vous que vous préférez désormais les tableaux aux graphiques.
 
-Il permet de personnaliser les interactions, mais ne remplace pas les sources de données organisationnelles, les autorisations ou les contrôles de gouvernance.
+Consultez la carte de confirmation ou la notification dans le chat lorsque Coworker met à jour ou supprime une mémoire.
 
-## Stockage des préférences en mémoire
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
 
-L’un des moyens les plus simples d’enregistrer des informations consiste à les énoncer clairement au cours d’une conversation.
+## Mémoire et historique des conversations {#memory-vs-conversation-history}
 
-Par exemple :
+Utilisez l’historique des conversations pour revenir à une conversation précédente et vérifier ce qui s’est passé. Utilisez la mémoire pour transférer les préférences sélectionnées dans les conversations ultérieures.
 
-- Rôle et responsabilités professionnels
-- Style de communication préféré
-- Préférences de création de rapports
-- Informations sur le fuseau horaire
-- Terminologie fréquemment utilisée
+La mémoire n&#39;est pas un enregistrement de chaque conversation. L’enregistrement d’une préférence ne conserve pas un rapport, une analyse ou un workflow de campagne complet pour une exécution ultérieure.
 
-Utilisation d’expressions telles que « Mémoriser... » permet à Coworker d’identifier les préférences qui doivent être conservées pour les sessions suivantes.
+## Mémoire et contexte commercial {#memory-vs-business-context}
 
-## Exemple pratique : rapports de performances de campagne
+Utilisez la mémoire pour vos préférences prises en charge et vos paramètres de travail par défaut. Le contexte commercial concerne une signification organisationnelle partagée plutôt que les préférences de réponse individuelles.
 
-La vidéo montre comment Memory peut rationaliser les workflows de création de rapports à l’aide de Customer Journey Analytics.
+La mémoire ne remplace pas les sources de données organisationnelles, les autorisations ou les contrôles de gouvernance. Ne l’utilisez pas comme base de connaissances de l’organisation.
 
-Dans l&#39;exemple :
+## Limites de la mémoire {#important-considerations}
 
-1. Un utilisateur demande un rapport de performances de campagne.
-2. Un collègue identifie les sources de données et les composants de reporting.
-3. L’utilisateur enregistre les paramètres de rapports favoris en mémoire.
-4. Coworker applique automatiquement ces préférences dans les analyses futures.
+Traitez la mémoire comme une personnalisation et non comme un système d’enregistrement. Ne vous y fiez pas en tant que source faisant autorité pour les données client, les performances de campagne, les exigences légales ou les décisions de sécurité.
 
-Par conséquent, les rapports suivants sont générés à l’aide des dimensions, mesures et hypothèses de rapports préférées de l’utilisateur ou de l’utilisatrice, sans nécessiter d’instructions supplémentaires.
+Les mémoires enregistrées n’expirent pas par défaut.
 
-## Gestion de la mémoire
-
-Les utilisateurs gardent le contrôle des informations stockées en mémoire.
-
-Dans **Personnalisations > Mémoire**, les utilisateurs peuvent :
-
-- Activer ou désactiver la mémoire
-- Vérifier les préférences stockées
-- Inspecter des entrées de mémoire individuelles
-- Modifier les informations enregistrées
-- Supprimer les mémoires devenues inutiles
-
-Les commandes disponibles peuvent varier en fonction des paramètres d’organisation et de l’expérience Adobe activée par les administrateurs.
-
-## Points importants
-
-La mémoire est conçue pour la personnalisation et non comme un système d’enregistrement.
-
-Ne vous fiez pas à la Mémoire comme source faisant autorité pour :
-
-- Données client
-- Données de performances de la campagne
-- Exigences légales
-- Décisions de conformité
-- Décisions de sécurité
-
-La mémoire ne permet pas non plus :
-
-- Octroi de l’accès aux produits Adobe
-- Fournir des autorisations supplémentaires
-- Remplacer les contrôles de gouvernance
-- Remplacer les systèmes de données de l&#39;organisation
-
-Respectez toujours les politiques de gouvernance et les conseils d’administration de votre entreprise.
-
-## Points clés
-
-La mémoire des collègues d’Adobe permet de réduire les instructions répétitives et de créer des expériences d’IA plus personnalisées en apportant des préférences et des corrections importantes dans les conversations.
-
-En vous rappelant comment vous aimez travailler, Coworker peut devenir de plus en plus utile au fil du temps tout en continuant à fonctionner dans le cadre des contrôles de gouvernance et de sécurité établis par votre organisation.
+Une valeur par défaut enregistrée n’accorde pas l’accès aux produits ou données Adobe, ne fournit pas d’autorisations supplémentaires ou ne remplace pas les contrôles de gouvernance. Suivez les politiques de votre entreprise et les conseils de l’administrateur.

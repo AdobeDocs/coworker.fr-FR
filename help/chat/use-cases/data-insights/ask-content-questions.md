@@ -4,9 +4,9 @@ description: Demandez à vos collègues de discuter de votre contenu dans un lan
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 3%
 ---
 
@@ -18,9 +18,9 @@ Utilisez la discussion Adobe CX Enterprise Coworker pour obtenir des réponses p
 
 Il comprend la structure des données Content Analytics et applique les règles de création de rapports d’un analyste expérimenté, de sorte que les spécialistes marketing et les autres utilisateurs professionnels obtiennent des résultats fiables sans expertise approfondie de Content Analytics.
 
-Pour d’autres cas d’utilisation de performances du contenu, voir [Présentation des performances du contenu](/help/chat/use-cases/data-insights/content-performance.md).
+Pour d’autres cas d’utilisation des performances du contenu, consultez [Aperçu des performances du contenu](/help/chat/use-cases/data-insights/content-performance.md).
 
-**Idéal pour :** utilisateur professionnel, Analyste
+**Idéal pour :** utilisateur professionnel, analyste
 
 ## Conditions préalables
 
@@ -28,15 +28,15 @@ Pour d’autres cas d’utilisation de performances du contenu, voir [Présentat
 
 Pour poser des questions sur votre contenu, vous avez besoin de :
 
-* La conversation avec un collègue est connectée à vos vues de données Customer Journey Analytics. Voir [Commencer à analyser les données avec la discussion entre collègues](/help/chat/use-cases/data-insights/analytics-chat.md).
+* La conversation avec un collègue est connectée à vos vues de données Customer Journey Analytics. Voir [Commencer à analyser les données avec la conversation de collègue](/help/chat/use-cases/data-insights/analytics-chat.md).
 * Accès en affichage aux vues de données à analyser. La discussion avec un collègue hérite de vos autorisations de Customer Journey Analytics.
-* Une vue de données configurée pour Content Analytics. Voir [Configuration de Content Analytics](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/content-analytics/configuration/configuration) dans le guide de Customer Journey Analytics.
+* Une vue de données configurée pour Content Analytics. Voir [Configurer Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/configuration) dans le guide de Customer Journey Analytics.
 
 ## Poser une question sur le contenu
 
 1. Connectez-vous à un collègue.
 
-1. Sélectionnez **[!UICONTROL Nouvelle conversation]**.
+1. Select **[!UICONTROL Nouvelle conversation]**.
 
 1. Dans le champ de texte, posez une question sur votre contenu. Par exemple :
 
@@ -46,7 +46,7 @@ Pour poser des questions sur votre contenu, vous avez besoin de :
 
    <!-- FLAG: The skill includes activation words and phrases, but they weren't provided. Confirm with the PM whether customers need to use specific words to trigger the skill, or whether any content question routes to it automatically. If specific words are needed, list them here. -->
 
-   Un collègue utilise les compétences `analyze-content` pour répondre aux questions sur le contenu.
+   Un collègue utilise la compétence `analyze-content` pour répondre aux questions sur le contenu.
 
 1. (Sous condition) Si votre question peut faire l’objet de plusieurs interprétations, répondez aux questions de clarification posées par vos collègues, telles que le type de contenu, le canal ou la période auxquels vous faites référence.
 
@@ -69,7 +69,7 @@ Le tableau suivant présente des exemples d’invites pour différents types de 
 
 <!-- FLAG: Confidence: High for the list of what the skill includes, metric matching, filtering pages by Experience ID, and choosing an attribution model per question (sourced from the PM's skill description and feature summary). Medium for the remaining details, which combine the skill description with the Content Analytics component reference in the Customer Journey Analytics guide. The skill's specific query defaults, attribution models, and visualization rules weren't provided. Confirm with the PM before adding them. -->
 
-Un collègue répond aux questions de contenu avec la compétence `analyze-content`, qui comprend le contexte et les mécanismes de sécurisation suivants. La compétence s’associe à la compétence `cja` et exécute toutes les requêtes sur vos vues de données Customer Journey Analytics via les mêmes outils Customer Journey Analytics.
+Un collègue répond aux questions sur le contenu avec la compétence `analyze-content`, qui inclut le contexte et les mécanismes de sécurisation suivants. La compétence s’associe à la compétence `cja` et exécute toutes les requêtes sur vos vues de données Customer Journey Analytics via les mêmes outils Customer Journey Analytics.
 
 ### Interroger les valeurs par défaut et clarifier les questions
 
@@ -90,14 +90,14 @@ Content Analytics effectue le suivi de deux types de contenu : ressources et exp
 
 La compétence comprend la structure des données Content Analytics. Par exemple :
 
-* **ID d’expérience :** lorsque vous posez des questions sur une page spécifique, les compétences sont filtrées par l’ID d’expérience de contenu qui identifie cette page.
-* **Attributs générés par l’IA :** chaque ressource et expérience est décrite par des attributs tels que le style, les couleurs, le ton et la stratégie de persuasion de la photographie. La compétence utilise ces attributs pour expliquer pourquoi le contenu fonctionne bien, et pas seulement quel contenu fonctionne bien.
+* **ID d’expérience :** lorsque vous posez des questions sur une page spécifique, la compétence est filtrée par l’ID d’expérience de contenu qui identifie cette page.
+* **Attributs générés par l’IA :** Chaque ressource et expérience est décrite par des attributs tels que le style de photographie, les couleurs, le ton et la stratégie de persuasion. La compétence utilise ces attributs pour expliquer pourquoi le contenu fonctionne bien, et pas seulement quel contenu fonctionne bien.
 
-Pour obtenir la liste complète des composants, voir [Composants &#x200B;](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/content-analytics/report/components) dans le guide de Customer Journey Analytics.
+Pour obtenir la liste complète des composants, voir [Composants Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/components) dans le guide de Customer Journey Analytics.
 
 ### Attribution
 
-La compétence choisit le modèle d’attribution qui correspond à votre question. Par exemple, la réponse à une question sur les clics sur une image est différente de celle sur le chiffre d’affaires généré par cette image. Pour plus d’informations, voir [Modèles d’attribution](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) dans le guide de Customer Journey Analytics.
+La compétence choisit le modèle d’attribution qui correspond à votre question. Par exemple, la réponse à une question sur les clics sur une image est différente de celle sur le chiffre d’affaires généré par cette image. Pour plus d’informations, voir [Modèles d’attribution](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) dans le guide Customer Journey Analytics.
 
 ### Analyses et workflows courants
 
@@ -121,10 +121,10 @@ Les compétences sélectionnent les visualisations qui correspondent à votre qu
 * Nommez la mesure et la période à analyser, par exemple le chiffre d’affaires du dernier trimestre.
 * Spécifiez les segments, audiences ou canaux que vous souhaitez comparer.
 * Renseignez-vous sur les attributs de contenu, tels que les images, les thèmes ou les messages, plutôt que sur les fichiers individuels lorsque vous souhaitez savoir pourquoi le contenu fonctionne bien.
-* Ajoutez la vue de données de votre choix à la mémoire du Chat de vos collègues si vous analysez toujours la même vue. Voir [Ajouter une préférence de vue de données ou de suite de rapports en mémoire](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Demandez explicitement à Chat Coworker de mémoriser votre vue de données par défaut. Voir [Enregistrer les paramètres de reporting par défaut](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Étapes suivantes
 
-* Pour d’autres cas d’utilisation de performances de contenu, voir [Présentation des performances du contenu](/help/chat/use-cases/data-insights/content-performance.md).
-* Pour en savoir plus sur Content Analytics, consultez la présentation de Content Analytics [&#128279;](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/content-analytics/content-analytics) dans le guide de Customer Journey Analytics.
-* Pour obtenir un aperçu de l’analyse des données avec le Chat des collègues, y compris des bonnes pratiques, consultez [Analyse des données avec le Chat des collègues](/help/chat/use-cases/data-insights/analytics-overview.md).
+* Pour d’autres cas d’utilisation des performances du contenu, consultez [Aperçu des performances du contenu](/help/chat/use-cases/data-insights/content-performance.md).
+* Pour en savoir plus sur Content Analytics, consultez la [présentation de Content Analytics](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/content-analytics/content-analytics) dans le guide de Customer Journey Analytics.
+* Pour obtenir un aperçu de l&#39;analyse des données avec le Chat Coworker, y compris les bonnes pratiques, consultez [Analyse des données avec le Chat Coworker](/help/chat/use-cases/data-insights/analytics-overview.md).
