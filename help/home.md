@@ -4,9 +4,9 @@ description: Découvrez Adobe CX Enterprise Coworker, un coéquipier optimisé p
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 0400523f673d561b8c30d90ada92b0fc03765f37
 workflow-type: tm+mt
-source-wordcount: '1372'
+source-wordcount: '1374'
 ht-degree: 16%
 ---
 # Présentation de CX Enterprise Coworker {#overview}
@@ -25,7 +25,7 @@ Le Module de conversation des collègues et les Projets des collègues partagent
 * **Compétences :** Utilisez des playbooks réutilisables en Markdown brut pour les tâches courantes d’expérience client.
 * **Connecteurs MCP :** Agissez sur Adobe et les systèmes externes par le biais d’un accès régi, à l’aide de connecteurs intégrés ou de vos propres connecteurs.
 * **Gouvernance :** gardez le contrôle par le biais de points de contrôle d’approbation, d’autorisations héritées de votre organisation Adobe, de vérifications avant l’exécution des actions et d’un journal d’audit.
-* **Mémoire :** appliquez des préférences, des décisions et des corrections entre les sessions, des règles d’organisation à vos préférences personnelles.
+* **Mémoire :** Enregistrez explicitement les préférences professionnelles prises en charge et les valeurs par défaut de travail, puis appliquez-les automatiquement, le cas échéant, dans toutes les conversations.
 * **Collaboration (projets de collègues uniquement) :** conservez tous les intervenants dans un thread de projet, en reliant les révisions, les approbations et les sorties des agents au travail, du bref au lancement.
 
 ## Choisir une expérience

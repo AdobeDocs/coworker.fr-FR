@@ -4,14 +4,14 @@ description: Configurez le Module de conversation Adobe CX Enterprise Coworker p
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # Commencer à analyser les données avec le chat des collègues
 
-Configurez le Module de conversation Adobe CX Enterprise Coworker pour analyser vos vues de données Customer Journey Analytics ou suites de rapports Adobe Analytics, puis suivez un exemple pratique. Pour une présentation de ce que vous pouvez faire avec le Chat Coworker, y compris les cas d’utilisation, les compétences et les bonnes pratiques, voir [Analyse des données avec le Chat Coworker](/help/chat/use-cases/data-insights/analytics-overview.md). Pour utiliser plutôt Coworker dans un panneau de conversation dans Customer Journey Analytics Analysis Workspace, voir [Utiliser l’expérience intégrée au produit pour Coworker](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-workspace/coworker) dans le guide de Customer Journey Analytics.
+Configurez le Module de conversation Adobe CX Enterprise Coworker pour analyser vos vues de données Customer Journey Analytics ou suites de rapports Adobe Analytics, puis suivez un exemple pratique. Pour une présentation de ce que vous pouvez faire avec le Chat Coworker, y compris les cas d’utilisation, les compétences et les bonnes pratiques, voir [Analyse des données avec le Chat Coworker](/help/chat/use-cases/data-insights/analytics-overview.md). Pour utiliser plutôt Coworker dans un panneau de conversation dans Customer Journey Analytics Analysis Workspace, consultez [Utiliser l’expérience intégrée au produit pour Coworker](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-workspace/coworker) dans le guide de Customer Journey Analytics.
 
 Avant de commencer, découvrez l’interface et les options de personnalisation de la conversation avec un collègue, puis assurez-vous que ce dernier est connecté à Customer Journey Analytics ou Adobe Analytics et aux vues de données ou suites de rapports appropriées.
 
@@ -34,15 +34,15 @@ Avant d’utiliser la discussion avec des collègues avec vos données Customer 
 * Compétences
 * Et en plus
 
-Pour plus d’informations, consultez le [Guide de l’interface utilisateur de conversation des collègues](/help/chat/ui-guide.md).
+Pour plus d&#39;informations, consultez le [Guide de l&#39;interface utilisateur de conversation de collègues](/help/chat/ui-guide.md).
 
 ## Vérification des intégrations Analytics
 
 La discussion avec les collègues se connecte à Customer Journey Analytics et Adobe Analytics par le biais d’intégrations. Avant de commencer, assurez-vous que l’intégration de votre produit est connectée.
 
-1. Dans Collègue, sélectionnez [!UICONTROL **Personnalisations**] dans le rail de gauche.
+1. Dans Coworker, sélectionnez [!UICONTROL **Personnalisations**] dans le rail de gauche.
 
-1. Sélectionnez l’onglet [!UICONTROL **Intégrations**], puis assurez-vous que les [!UICONTROL **cja-mcp**] et [!UICONTROL **aa-mcp**] sont disponibles dans votre liste de serveurs connectés.
+1. Select l’onglet [!UICONTROL **Intégrations**], puis assurez-vous que [!UICONTROL **cja-mcp**] et [!UICONTROL **aa-mcp**] sont disponibles dans votre liste de serveurs connectés.
 
    Utilisez le champ de recherche pour filtrer rapidement la liste des intégrations disponibles.
 
@@ -50,7 +50,7 @@ La discussion avec les collègues se connecte à Customer Journey Analytics et A
 
 1. (Conditionnel) Si l’intégration n’est pas répertoriée, sélectionnez [!UICONTROL **Ajouter un serveur**] pour l’ajouter.
 
-   Pour plus d’informations, voir [Connexion d’un serveur](/help/chat/ui-guide.md#server) dans le guide de prise en main.
+   Pour plus d&#39;informations, voir [Connexion d&#39;un serveur](/help/chat/ui-guide.md#server) dans le guide de prise en main.
 
 ## Se connecter à la vue de données ou à la suite de rapports appropriée
 
@@ -60,9 +60,9 @@ Vous pouvez avoir accès à différentes vues de données dans Customer Journey 
 
 ### Choix des vues de données ou des suites de rapports à utiliser
 
-Indiquez à votre collègue les types de questions auxquelles vous souhaitez obtenir une réponse et demandez-lui quelles vues de données ou suites de rapports auxquelles vous avez accès et qui fournissent ces informations. Vous pouvez également [définir votre vue de données ou votre suite de rapports comme préférence en mémoire](#add-a-data-view-or-report-suite-preference-in-memory).
+Indiquez à votre collègue les types de questions auxquelles vous souhaitez obtenir une réponse et demandez-lui quelles vues de données ou suites de rapports auxquelles vous avez accès et qui fournissent ces informations. Vous pouvez également [enregistrer les paramètres de rapport par défaut en mémoire](#add-a-data-view-or-report-suite-preference-in-memory).
 
-**Vous:**
+**Vous :**
 
 >[!BEGINSHADEBOX]
 
@@ -70,7 +70,7 @@ J&#39;aimerais savoir où les clients décrochent sur le parcours des clients. �
 
 >[!ENDSHADEBOX]
 
-**Réponse du Chat des collègues :**
+**Réponse de conversation de collègues :**
 
 >[!BEGINSHADEBOX]
 
@@ -78,7 +78,7 @@ Vous avez accès à trois vues de données. La vue de données `Customer lifecyc
 
 >[!ENDSHADEBOX]
 
-**Vous:**
+**Vous :**
 
 >[!BEGINSHADEBOX]
 
@@ -86,23 +86,23 @@ Très bien, utilisons cette vue de données.
 
 >[!ENDSHADEBOX]
 
-**Réponse du Chat des collègues :**
+**Réponse de conversation de collègues :**
 
 >[!BEGINSHADEBOX]
 
-D’accord, j’utiliserai la vue de données `Customer lifecycle` pour répondre aux questions futures de cette session de conversation.
+D&#39;accord, j&#39;utiliserai la vue de données `Customer lifecycle` pour répondre aux questions futures de cette session de conversation.
 
 >[!ENDSHADEBOX]
 
-### Ajout d’une préférence de vue de données ou de suite de rapports en mémoire
+### Enregistrer les paramètres de reporting par défaut {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Le Chat Coworker contient une fonctionnalité de mémoire qui vous permet de lui donner accès à des informations qui s’étendent sur toutes les conversations. Il est recommandé d’ajouter vos vues de données ou suites de rapports préférées en tant que préférences dans la mémoire de votre collègue.
+Demandez explicitement au Chat des collègues de se souvenir de votre vue de données ou suite de rapports par défaut. Par exemple, rappelez-vous que votre vue de données par défaut est `Customer lifecycle`.
 
-1. Dans le volet de navigation de gauche de la discussion entre collègues, sélectionnez l’icône Mémoire .
+Vous pouvez également demander des préférences pour les jeux de données, les dimensions et les filtres. Le collaborateur évalue si chaque préférence demandée est valide.
 
-1. Sur la page Mémoire, dans la section [!UICONTROL **Préférences stockées**], spécifiez une ou plusieurs vues de données ou suites de rapports que vous souhaitez que le Module de conversation des collaborateurs utilise dans vos conversations.
+Consultez la carte de confirmation ou la notification dans le chat lorsque un collègue enregistre la préférence. Mon collègue applique la valeur par défaut enregistrée lorsque cela est pertinent dans les conversations ultérieures.
 
-   ![Section Mémoire du rail de gauche](../../assets/coworker-memory.png)
+Une préférence enregistrée n’accorde pas l’accès aux données et ne définit pas de mesures. Pour connaître les préférences et exclusions prises en charge, consultez [Mémoire dans Coworker](/help/customizations/memory/what-is-memory.md).
 
 ## Exemple : Rechercher l’endroit où les clients repartent
 
@@ -112,7 +112,7 @@ Par exemple, en tant que responsable marketing, marchandiseur ou responsable de 
 
 >[!NOTE]
 >
->Les illustrations ci-dessous sont des exemples de données pour un retailer fictif, [!DNL TechPulse Electronics], utilisé pour montrer la forme de la conversation.
+>Les figures ci-dessous sont des exemples de données pour un retailer fictif, [!DNL TechPulse Electronics], utilisé pour montrer la forme de la conversation.
 
 ### Les types de questions que vous pouvez poser
 
@@ -128,7 +128,7 @@ Vous n’avez pas besoin de savoir ce qu’est une « visualisation des abandons
 
 #### &#x200B;1. Commencez par la question commerciale
 
-**Vous:**
+**Vous :**
 
 >[!BEGINSHADEBOX]
 
@@ -136,7 +136,7 @@ Où perdons-nous des gens sur le chemin de l&#39;achat ?
 
 >[!ENDSHADEBOX]
 
-**Réponse du Chat des collègues :**
+**Réponse de conversation de collègues :**
 
 Notez que le Module de conversation des collègues sélectionne la visualisation appropriée, séquence les points de contact et ajoute même les étapes suivantes recommandées.
 
@@ -155,11 +155,11 @@ C&#39;est là que vous perdez des gens :
 | Ajouts au panier | 34,045 | Achat de 16,4 % | 83,6 % abandonnent le panier |
 | Achats | 5,582 | — | — |
 
-**La grande découverte : acheter un panier est votre plus grande fuite**
+**Le plus gros résultat : acheter un panier est votre plus grande fuite**
 
 28 463 personnes ajoutent des articles à leur panier, mais ne terminent jamais l’achat. Il s&#39;agit d&#39;un taux de décrochage de 83,6 % du panier à l&#39;achat, soit de loin le point de défaillance le plus important.
 
-**Qu’est-ce que cela vous apprend sur les priorités**
+**Ce que cela vous apprend sur les priorités :**
 
 | Priorité | Problème | Échelle des opportunités |
 | --- | --- | --- |
@@ -173,13 +173,13 @@ C&#39;est là que vous perdez des gens :
 1. Examiner l’abandon de panier par type d’appareil : le passage en caisse mobile détruit-il les conversions ?
 1. Identifier les produits les plus abandonnés : problème de prix ? Surprise d&#39;expédition ?
 
-**Dans laquelle de celles-ci voudriez-vous que je creuse ensuite ?** La répartition des canaux vous indiquerait directement quelles actions marketing vous amènent « quasi-acheteurs » par rapport aux acheteurs réels.
+**Dans lequel de ces éléments souhaiteriez-vous que je creuse ensuite ?** La répartition des canaux vous indiquerait directement quelles actions marketing vous amènent « quasi-acheteurs » par rapport aux acheteurs réels.
 
 >[!ENDSHADEBOX]
 
 #### &#x200B;2. Forer dans la fuite
 
-**Vous:**
+**Vous :**
 
 >[!BEGINSHADEBOX]
 
@@ -187,11 +187,11 @@ D’accord, répartissons par canal marketing
 
 >[!ENDSHADEBOX]
 
-**Réponse du Chat des collègues :**
+**Réponse de conversation de collègues :**
 
 >[!BEGINSHADEBOX]
 
-Tableau Funnel ![affichant les taux de conversion et de déperdition répartis par canal marketing](../../assets/coworker-funnel-response2.png)
+![Tableau Funnel affichant les taux de conversion et de déperdition répartis par canal marketing](../../assets/coworker-funnel-response2.png)
 
 Il existe une dimension **Canal marketing** personnalisée. Permettez-moi d’extraire le funnel par cela, puis de calculer les taux de conversion par canal et d’identifier où chaque canal fuit.
 
@@ -208,13 +208,13 @@ C&#39;est une découverte très révélatrice. Voici la répartition funnel par 
 | Rémunération sociale | 12,684 | 45.4% | 55.7% | 16.0% | 4.03% | $512.17 |
 | Affichage | 6,511 | 45.3% | 55.7% | 16.2% | 4.09% | $501.45 |
 
-**Principaux points à retenir :**
+**Points clés à retenir :**
 
 1. Le taux de chute du panier à l’achat est uniformément mauvais sur tous les canaux (83 à 84 %). Cela signifie que le problème n&#39;est pas lié à la qualité du trafic - chaque canal convertit les utilisateurs en panier à des taux similaires. La fuite se trouve dans votre expérience de passage en caisse elle-même, pas dans votre marketing.
 1. Aucun canal n’est significativement meilleur ou pire lors de la conversion. Les taux de conversion globaux se regroupent étroitement entre 3,8 % et 4,2 %, et le chiffre d’affaires par session est presque identique (495 à 512 $).
 1. Là où l’impact sur le volume est le plus important : le référencement payant perd le plus de monde en termes absolus (9 015 abandons de panier), suivi du référencement organique (6 449 perdus). Il s’agit des opportunités les plus importantes en termes de valeur monétaire, car elles génèrent le plus de trafic.
 
-**Qu’est-ce que cela vous indique stratégiquement**
+**Ce que cela vous indique stratégiquement**
 
 Les canaux marketing font leur travail : ils attirent tous les utilisateurs et les ajoutent au panier à des taux similaires. Le problème se situe en aval du marketing : votre caisse et votre flux de paiement sont là où l&#39;argent fuit.
 
@@ -224,13 +224,13 @@ Les canaux marketing font leur travail : ils attirent tous les utilisateurs et l
 1. Identifiez les canaux marketing qui génèrent le trafic mobile le plus important. Dépensez-vous des dollars de médias achetés pour envoyer des utilisateurs vers un funnel mobile endommagé ?
 1. Vérifier s’il y a un signal de section de page ou de site — Peut-on voir quelles pages de passage en caisse les utilisateurs mobiles consultent en dernier avant d’abandonner ?
 
-**Quel angle souhaitez-vous explorer ensuite ?**
+**Quel angle voulez-vous explorer ensuite ?**
 
 >[!ENDSHADEBOX]
 
 #### &#x200B;3. Poursuivre l’enquête
 
-**Vous:**
+**Vous :**
 
 >[!BEGINSHADEBOX]
 
@@ -238,7 +238,7 @@ Intéressant. Essayons de ventiler par type d’appareil.
 
 >[!ENDSHADEBOX]
 
-**Réponse du Chat des collègues :**
+**Réponse de conversation de collègues :**
 
 >[!BEGINSHADEBOX]
 
@@ -268,7 +268,7 @@ L’expérience de navigation et d’ajout au panier est correcte sur mobile (ta
 
 Si le passage en caisse mobile était converti au même taux que le poste de travail, vous gagneriez environ 1 991 achats supplémentaires, soit une augmentation de 35 % du volume total d’achats résultant de la correction d’une expérience.
 
-**Que se passe-t-il probablement**
+**Que se passe-t-il probablement** ?
 
 Le modèle de données (engagement égal, passage en caisse catastrophique) est un signal classique pour :
 
@@ -283,13 +283,13 @@ Le modèle de données (engagement égal, passage en caisse catastrophique) est 
 1. Identifiez les canaux marketing qui génèrent le trafic mobile le plus important. Dépensez-vous des dollars de médias achetés pour envoyer des utilisateurs vers un funnel mobile endommagé ?
 1. Vérifiez si la conversion de passage en caisse de la campagne « Holiday_flash_sale » est meilleure : les campagnes pilotées par l’urgence peuvent surmonter le conflit de passage en caisse.
 
-**Quelles sont les données que vous souhaitez explorer ou celles-ci sont-elles suffisantes pour être transmises à votre équipe d’expérience utilisateur et de passage en caisse ?**
+**Quels éléments souhaitez-vous explorer ou s&#39;agit-il de preuves suffisantes à présenter à votre équipe d&#39;expérience utilisateur et de passage en caisse ?**
 
 >[!ENDSHADEBOX]
 
 #### &#x200B;4. Transformez-la en décision
 
-**Vous:**
+**Vous :**
 
 >[!BEGINSHADEBOX]
 
@@ -297,13 +297,13 @@ Alors que dois-je faire ?
 
 >[!ENDSHADEBOX]
 
-**Réponse du Chat des collègues :**
+**Réponse de conversation de collègues :**
 
 >[!BEGINSHADEBOX]
 
 D&#39;après ce que montrent les données, voici ce sur quoi je me concentrerais :
 
-* **Corrigez le passage en caisse mobile, il ne s’agit pas d’un problème de canal.** Chaque canal convertit les utilisateurs en panier à un taux similaire et sain, de sorte que les dépenses publicitaires fonctionnent à tous les niveaux. Le chiffre d’affaires est perdu spécifiquement dans le flux de passage en caisse mobile, où se trouve le correctif.
+* **Corrigez le passage en caisse mobile, ce n&#39;est pas un problème de canal.** Chaque canal convertit les utilisateurs en panier à un taux similaire et sain, de sorte que les dépenses publicitaires fonctionnent à tous les niveaux. Le chiffre d’affaires est perdu spécifiquement dans le flux de passage en caisse mobile, où se trouve le correctif.
 * **Commencez par le paiement et la friction de formulaire.** Il s’agit des raisons les plus courantes pour lesquelles les acheteurs mobiles à forte intention abandonnent un panier. Offrir des options de porte-monnaie mobile et raccourcir le formulaire sont généralement les gains les plus rapides.
 * **Vérifier à nouveau après le correctif.** Une fois que le passage en caisse a changé d’expédition, vérifiez si le taux de panier à l’achat de Mobile évolue vers le taux de poste de travail de 23,2 %.
 
@@ -335,8 +335,8 @@ Pour ouvrir une visualisation dans un nouveau projet Analysis Workspace :
 
 1. (Facultatif) Partagez votre projet Workspace avec toute personne de votre choix.
 
-   Pour plus d’informations sur Analysis Workspace, consultez [Présentation d’Analysis Workspace](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-workspace/home) dans la documentation de Customer Journey Analytics, ou [Présentation d’Analysis Workspace](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/home) dans la documentation d’Adobe Analytics.
+   Pour plus d’informations sur Analysis Workspace, consultez [Présentation d’Analysis Workspace](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-workspace/home) dans la documentation de Customer Journey Analytics ou [Présentation d’Analysis Workspace](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/home) dans la documentation d’Adobe Analytics.
 
 ## Étapes suivantes
 
-Pour d’autres cas d’utilisation, les compétences utilisées par Coworker Chat pour analyser vos données et les bonnes pratiques pour écrire des invites, voir [Analyser les données avec Coworker Chat](/help/chat/use-cases/data-insights/analytics-overview.md).
+Pour d&#39;autres cas d&#39;utilisation, les compétences utilisées par Coworker Chat pour analyser vos données et les bonnes pratiques pour écrire des invites, consultez [Analyser les données avec Coworker Chat](/help/chat/use-cases/data-insights/analytics-overview.md).

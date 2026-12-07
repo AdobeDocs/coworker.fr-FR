@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 4%
 ---
 # Prise en main du chat des collègues {#ui-guide}
@@ -107,7 +107,7 @@ Pour poser une question à Coworker :
 1. [Ouvrir un collègue](#sign-in).
 1. Effectuez l’une des opérations suivantes :
 
-   * Sélectionnez une invite sous **[!UICONTROL Suggérée pour vous]**. La discussion avec les collègues l’ajoute à la zone de saisie, où vous pouvez le modifier.
+   * Select une invite sous **[!UICONTROL Suggérée pour vous]**. La discussion avec les collègues l’ajoute à la zone de saisie, où vous pouvez le modifier.
    * Saisissez votre propre demande dans la zone **[!UICONTROL Demander à un collègue]**.
 
 1. (Facultatif) Ajoutez du contexte, choisissez la manière dont le Module de conversation des collègues répond ou dictez votre message. Voir [Ajouter du contexte et choisir un style de réponse](#input-options).
@@ -221,7 +221,7 @@ Les compétences sont des fonctionnalités spécialisées que le Module de conve
 1. Dans l’onglet **[!UICONTROL Compétences]**, cliquez sur **[!UICONTROL Ajouter des compétences]** pour installer des compétences à partir d’une nouvelle source.
 1. Saisissez un nom dans **[!UICONTROL Rechercher]** pour trouver une compétence.
 Utilisez le bouton d’affichage pour basculer entre les dispositions de grille et de liste.
-1. Sélectionnez une compétence pour voir le plug-in auquel il appartient, quand le Chat des collègues l’utilise, et les fichiers qu’il inclut.
+1. Select une compétence pour voir le plug-in auquel il appartient, quand Coworker Chat l&#39;utilise, et les fichiers qu&#39;il inclut.
 
 1. (Facultatif) Cliquez sur **[!UICONTROL Afficher le fichier SKILL.md]** pour lire la définition complète de la compétence, ou cliquez sur **[!UICONTROL Supprimer le Source]** pour désinstaller la compétence.
 
@@ -264,10 +264,12 @@ Un plug-in regroupe les compétences et les serveurs afin que vous puissiez les 
 
 ### Gestion de la mémoire
 
-La mémoire permet au Module de conversation des collègues de mémoriser vos préférences dans les conversations, afin que les réponses restent pertinentes au fil du temps. Utilisez l’onglet **[!UICONTROL Mémoire]** pour contrôler ce qu’il conserve.
+Demandez explicitement au Chat des collègues de se souvenir des préférences professionnelles prises en charge et des valeurs par défaut de travail. Mon collègue applique automatiquement les préférences enregistrées lorsque cela est pertinent dans des conversations ultérieures.
 
-1. Cliquez sur **[!UICONTROL Mémoire]** sur la page Personnalisations.
-1. Activer **[!UICONTROL Activer la mémoire]**. Désactivez-le pour empêcher le Module de conversation des collègues de se souvenir d’une session à l’autre.
-1. Sous **[!UICONTROL Préférences stockées]**, passez en revue ce que la conversation avec le collègue a enregistré. Vous pouvez modifier, supprimer ou inspecter chaque entrée, et filtrer les entrées par catégorie.
-1. Utilisez **[!UICONTROL Historique des mémoires enregistrées]** pour afficher une chronologie des modifications apportées à vos mémoires.
+Accédez à **[!UICONTROL Personnalisations]** > **[!UICONTROL Mémoire]** pour afficher les mémoires enregistrées, les supprimer ou désactiver la mémoire au niveau de l’utilisateur.
 
+Pour modifier une préférence, demandez à Chat Coworker de la mettre à jour dans le chat.
+
+Pour obtenir des exemples pris en charge et les limites de l&#39;étendue, consultez [Mémoire dans Coworker](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
