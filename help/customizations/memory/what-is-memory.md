@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Indiquez la préférence que vous souhaitez que Coworker conserve, plutôt que d
 1. Consultez la carte de confirmation ou la notification dans le chat lorsque Coworker enregistre, met à jour ou supprime une mémoire.
 
 Un collègue évalue si une préférence demandée est valide avant de l’enregistrer.
-
-## Contenu de mémoire non pris en charge {#unsupported-memory-content}
-
-Une requête explicite ne développe pas ce que la mémoire prend en charge. Le contenu suivant ne relève pas de la portée de la mémoire de cette version :
-
-| Contenu | Exemple |
-| --- | --- |
-| Règles commerciales ou logique | Une définition commerciale de la résiliation correspond à 90 jours d’inactivité. |
-| Glossaire ou mappages terminologiques | Mappage des commandes en ligne à une mesure d’analyse spécifique. |
-| Workflows ou procédures réutilisables | Procédure permanente de préparation et de publication d’un rapport de campagne. |
-
-Conservez les valeurs par défaut de travail distinctes de la signification commerciale. Une vue de données par défaut identifie l’endroit où vous travaillez généralement. Il ne définit pas de mesure, de calcul ni de mappage terminologique.
 
 ## Préférences enregistrées dans les conversations {#saved-preferences-in-conversations}
 
