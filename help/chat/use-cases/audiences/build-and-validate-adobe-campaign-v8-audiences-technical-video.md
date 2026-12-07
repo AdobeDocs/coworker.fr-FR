@@ -23,4 +23,4 @@ ht-degree: 0%
 
 Découvrez comment utiliser CX Enterprise Coworker pour transformer un brief de campagne en audience de panier abandonné dans Adobe Campaign v8 grâce à une conversation naturelle. Dans cette vidéo, affinez les règles de ciblage, validez les résultats à l’aide d’exemples de profils et de répartitions de conditions, puis approuvez la création d’audiences et passez en revue le workflow généré dans Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509276/?captions=fre_fr&learn=on)
