@@ -4,9 +4,9 @@ description: Découvrez la prise en charge linguistique et la préparation globa
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
 workflow-type: tm+mt
-source-wordcount: '1314'
+source-wordcount: '1313'
 ht-degree: 2%
 ---
 
@@ -115,29 +115,27 @@ Vous pouvez demander plusieurs langues cibles en une seule conversation. Un coll
 
 La compétence Localisation de contenu prend en charge les 21 langues suivantes.
 
-| Langue |
-| --- |
-| Arabe |
-| Portugais brésilien |
-| Bulgare |
-| Croate |
-| Tchèque |
-| Danois |
-| Anglais |
-| Français |
-| Allemand |
-| Hindi |
-| Hongrois |
-| Italien |
-| Japonais |
-| Coréen |
-| Macédonien |
-| Chinois simplifié |
-| Espagnol |
-| Suédois |
-| Chinois traditionnel |
-| Turc |
-| Ukrainien |
+- Arabe
+- Portugais brésilien
+- Bulgare
+- Croate
+- Tchèque
+- Danois
+- Anglais
+- Français
+- Allemand
+- Hindi
+- Hongrois
+- Italien
+- Japonais
+- Coréen
+- Macédonien
+- Chinois simplifié
+- Espagnol
+- Suédois
+- Chinois traditionnel
+- Turc
+- Ukrainien
 
 Cette liste s’applique à la localisation de contenu, et non à l’interface du produit ou aux conversations du chat des collègues. Un collègue vérifie que les paires de langue demandées sont prises en charge avant la traduction.
 
