@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ Les limites sont désactivées par défaut. Tant que vous n’avez pas défini d
 ## Ouvrir la gestion du crédit {#open-credit-management}
 
 1. Ouvrez l’expérience Collègue . Pour obtenir des instructions, voir [Connexion à un collègue](/help/chat/ui-guide.md#sign-in).
-1. Ouvrez le menu du profil et sélectionnez **[!UICONTROL Paramètres d’administration]**.
-1. Select **[!UICONTROL Crédits]**.
+1. Ouvrez le menu du profil et cliquez sur **[!UICONTROL Paramètres d’administration]**.
+1. Cliquez sur **[!UICONTROL Crédits]**.
 
    La page **[!UICONTROL Crédits]** s’ouvre avec deux onglets : **[!UICONTROL Aperçu]** et **[!UICONTROL Utilisation du crédit]**.
 
@@ -118,7 +118,7 @@ Utilisez la vue d’utilisation pour surveiller la consommation pour votre organ
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-Pour accéder aux paramètres des limites, sélectionnez **[!UICONTROL Gérer les limites]** dans l’onglet **[!UICONTROL Aperçu]**.
+Pour accéder aux paramètres des limites, cliquez sur **[!UICONTROL Gérer les limites]** dans l’onglet **[!UICONTROL Aperçu]**.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ Définissez une limite de crédit mensuelle pour contrôler le nombre de crédit
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Examinez le résumé de votre sélection.
-1. Sélectionnez **[!UICONTROL Appliquer]**.
+1. Cliquez sur **[!UICONTROL Appliquer]**.
 
    La liste des utilisateurs affiche désormais la limite mensuelle pour chaque utilisateur sélectionné. Les nouveaux utilisateurs reçoivent la limite par défaut à partir de leur première utilisation, si vous en définissez une.
 
