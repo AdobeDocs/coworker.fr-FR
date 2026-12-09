@@ -4,14 +4,40 @@ title: Notes de mise à jour de CX Enterprise Coworker pour les équipes
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
+source-git-commit: fa8baee2d0623a6370072b2c5a319dba21037832
 workflow-type: tm+mt
-source-wordcount: '6232'
+source-wordcount: '6429'
 ht-degree: 0%
 ---
 # Notes de mise à jour d’Adobe CX Enterprise Coworker pour les équipes {#release-notes}
 
 Les mises à jour de Coworker for Teams fonctionnent sur un modèle de diffusion continu qui permet une approche plus évolutive et plus progressive du déploiement des fonctionnalités.
+
+## Décembre 2026 {#dec-2026}
+
+**Date de publication : 4 décembre 2026**
+
+* Consultez des statuts de sous-domaine et des conseils plus clairs pour terminer la configuration.
+* Vérifiez les enregistrements DNS et ajoutez des expéditeurs provenant de sous-domaines vérifiés.
+* Triez les tableaux des sous-domaines et des expéditeurs par en-têtes de colonne.
+* Les limites de sous-domaine et les configurations en double expliquent les problèmes dans votre langue.
+* Redimensionnez les colonnes d&#39;administration d&#39;évaluation pour lire les libellés et les dates plus longs.
+* Les libellés d’édition et d’administration des emails utilisent une casse plus cohérente.
+* Envoyez directement les instructions personnalisées par e-mail à l’aide de la touche Entrée.
+* Les suggestions d’e-mail restent à portée de main lors du redimensionnement des panneaux de modification.
+* Les sections d’e-mail défilent régulièrement lors de mouvements de déplacement lents.
+* Les options de réponse sélectionnées comportent des descriptions plus claires et plus faciles à lire.
+* La progression de l’intégration et les annonces suivent la langue sélectionnée.
+* D’autres styles d’écriture de marque affichent les libellés dans votre langue.
+* Les champs de logo obligatoires expliquent les informations manquantes dans votre langue.
+* La validation des e-mails de suppression suit la langue de l’application sélectionnée.
+* Le focus au clavier revient après l’ajout de votre premier contact supprimé.
+* Les en-têtes de modèles italiens utilisent la formulation corrigée pour les créateurs.
+* Le remplacement des logos préserve les directives d’utilisation pour la génération future de contenu.
+* Les erreurs de remplacement de logo expliquent le problème tout en conservant vos modifications.
+* Les sites web de marque inatteignables fournissent des conseils utiles pour réessayer.
+* Les erreurs d’enregistrement des compétences restent visibles sans perdre votre brouillon.
+* Envoyez les fichiers joints dans le chat sans ajouter de message.
 
 ## Novembre 2026 {#nov-2026}
 
