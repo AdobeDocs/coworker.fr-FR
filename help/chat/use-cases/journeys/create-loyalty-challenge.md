@@ -30,7 +30,7 @@ Utilisez des invites en langage clair pour créer, configurer et lancer les déf
 
 ## Voir également
 
-- [Journey Agent](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent), pour d’autres fonctionnalités de l’IA d’AJO disponibles via le Module de conversation des collègues, telles que la création, l’analyse et la simulation de parcours.
+- [Journey Agent](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent), pour d’autres fonctionnalités de l’IA d’AJO disponibles via le Module de conversation des collègues, telles que la création, l’analyse et la simulation de parcours.
 - [Gestion des défis de fidélité](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-challenge-management){target="_blank"} dans la documentation de Adobe Journey Optimizer.
 - [Informations sur la fidélité](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-data-insight){target="_blank"} dans la documentation de Adobe Journey Optimizer, pour interroger les points de fidélité, les niveaux et les mesures de chiffre d’affaires.
 - [Compétences des collègues pour Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}, un aperçu des compétences des collègues dans Journey Optimizer.
