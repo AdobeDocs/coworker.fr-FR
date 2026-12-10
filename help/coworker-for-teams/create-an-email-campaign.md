@@ -140,7 +140,7 @@ Texte : raccourcissez ou allongez le texte, mettez-le à jour ou réécrivez-le 
 
 Utilisez Adobe Express pour modifier vos images dans Coworker pour les équipes. Vous pouvez l’utiliser avec ou sans licence .
 
-Utilisateurs disposant d’une licence : vous disposez d’un accès complet à l’éditeur web d’Adobe Express, ce qui vous permet d’ajuster les paramètres des ressources, de générer du contenu avec Firefly, d’ajouter du texte et d’appliquer des personnalisations supplémentaires. Pour plus d’informations, consultez la [documentation Adobe Express](https://helpx.adobe.com/express/web.html).
+Utilisateurs disposant d’une licence : vous disposez d’un accès complet à l’éditeur web d’Adobe Express, ce qui vous permet d’ajuster les paramètres des ressources, de générer du contenu avec Firefly, d’ajouter du texte et d’appliquer des personnalisations supplémentaires. Pour plus d’informations, consultez la [documentation Adobe Express](https://helpx.adobe.com/fr/express/web.html).
 
 Utilisateurs sans licence : vous pouvez utiliser l’un des outils suivants :
 
