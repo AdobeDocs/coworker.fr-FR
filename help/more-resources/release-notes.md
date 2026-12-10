@@ -33,7 +33,7 @@ Utilisez un collègue dans la langue prise en charge et traduisez le contenu pou
 
 Pour une couverture de mise à jour supplémentaire, sélectionnez les notes correspondant à l’expérience que vous utilisez.
 
-* [Notes de mise à jour de CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker) : améliorations et correctifs des fonctionnalités de conversation avec les collègues, répertoriés dans les notes de mise à jour d’Experience Platform.
+* [Notes de mise à jour de CX Enterprise Coworker](https://experienceleague.adobe.com/fr/docs/experience-platform/release-notes/latest#cx-enterprise-coworker) : améliorations et correctifs des fonctionnalités de conversation avec les collègues, répertoriés dans les notes de mise à jour d’Experience Platform.
 * [[!UICONTROL Notes de mise à jour de Coworker pour les équipes]](../coworker-for-teams/release-notes.md) : améliorations et correctifs des fonctionnalités de Coworker pour les équipes. Les versions sont diffusées en continu.
 
 ## Notes de mise à jour centrales de CX Enterprise {#cx-enterprise-release-notes}
