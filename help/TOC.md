@@ -6,7 +6,7 @@ description: En savoir plus sur les outils d’IA de CX Enterprise. Améliorez v
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
 source-wordcount: '420'
 ht-degree: 21%
@@ -20,7 +20,7 @@ ht-degree: 21%
 - Administration {#administration}
   - [Contrôle d’accès pour Coworker](./administration/access-control.md)
   - [Événements de collaborateur d’audit](./administration/audit.md)
-  - {hide-from-toc}[Gérer les crédits de collègue](./administration/manage-credits.md)
+  - [Gérer les crédits de collaborateur](./administration/manage-credits.md)
 - Conversation avec un collègue {#chat}
   - [À propos du chat des collègues](./chat/overview.md)
   - [Prise en main de la conversation avec un collègue](./chat/ui-guide.md)

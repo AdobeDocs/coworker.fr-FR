@@ -4,14 +4,22 @@ description: Découvrez les versions et les mises à jour de fonctionnalités d�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '281'
 ht-degree: 7%
 ---
 # Notes de mise à jour {#release-notes}
 
 Découvrez les nouvelles fonctionnalités et mises à jour d’Adobe CX Enterprise Coworker. Examinez chaque version par date.
+
+## 10 Décembre 2026 {#december-10-2026}
+
+Gérez les crédits de collaborateur et contrôlez l’utilisation dans l’ensemble de votre entreprise.
+
+| Fonctionnalité | Description |
+| --- | --- |
+| Gérer les crédits | Les administrateurs peuvent afficher les crédits contractés, disponibles et consommés, surveiller l’utilisation pour l’organisation et les utilisateurs individuels et définir des limites de crédit mensuelles. En savoir plus sur la [gestion des crédits](/help/administration/manage-credits.md). |
 
 ## 7 Décembre 2026 {#december-7-2026}
 
@@ -25,7 +33,7 @@ Utilisez un collègue dans la langue prise en charge et traduisez le contenu pou
 
 Pour une couverture de mise à jour supplémentaire, sélectionnez les notes correspondant à l’expérience que vous utilisez.
 
-* [Notes de mise à jour de CX Enterprise Coworker](https://experienceleague.adobe.com/fr/docs/experience-platform/release-notes/latest#cx-enterprise-coworker) : améliorations et correctifs des fonctionnalités de conversation avec les collègues, répertoriés dans les notes de mise à jour d’Experience Platform.
+* [Notes de mise à jour de CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker) : améliorations et correctifs des fonctionnalités de conversation avec les collègues, répertoriés dans les notes de mise à jour d’Experience Platform.
 * [[!UICONTROL Notes de mise à jour de Coworker pour les équipes]](../coworker-for-teams/release-notes.md) : améliorations et correctifs des fonctionnalités de Coworker pour les équipes. Les versions sont diffusées en continu.
 
 ## Notes de mise à jour centrales de CX Enterprise {#cx-enterprise-release-notes}
