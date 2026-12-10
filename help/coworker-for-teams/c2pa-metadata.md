@@ -4,14 +4,14 @@ title: Métadonnées C2PA dans Coworker pour les équipes
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '396'
+source-wordcount: '394'
 ht-degree: 27%
 ---
 # Métadonnées C2PA dans Coworker pour les équipes {#overview}
 
-De nouvelles lois sur la transparence de l’IA générative voient le jour, et Adobe s’efforce de respecter les exigences applicables dans les différentes juridictions. [Métadonnées C2PA](https://c2pa.org/) est l’outil de provenance utilisé par Adobe pour répondre aux exigences de ces lois.
+De nouvelles lois sur la transparence de l’IA générative voient le jour, et Adobe s’efforce de respecter les exigences applicables dans les différentes juridictions. [Les métadonnées C2PA](https://c2pa.org/) sont l’outil de provenance utilisé par Adobe pour répondre aux exigences de ces lois.
 
 Les métadonnées C2PA sont des métadonnées durables et invisibles qui enregistrent la manière dont un élément de contenu a été créé ou modifié. Lorsque vous générez ou modifiez une image à l’aide d’outils d’IA générative dans Coworker for Teams, des métadonnées C2PA sont automatiquement associées à cette image. Aucune action n’est requise de votre part.
 
@@ -40,4 +40,4 @@ Coworker for Teams conserve les métadonnées C2PA associées aux ressources d�
 
 * [Transparence du contenu d’IA générative](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/overview/content-transparency){target="_blank"}
 * [Instructions d’utilisation de l’IA générative d’Adobe Experience Cloud](https://www.adobe.com/fr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"}
-* [Mécanismes de sécurisation et limites](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/content-management/generate-content/gs-generative#generative-guardrails){target="_blank"}
+* [Mécanismes de sécurisation et limites](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/generate-content/gs-generative#generative-guardrails){target="_blank"}

@@ -4,14 +4,16 @@ description: Découvrez les versions et les mises à jour de fonctionnalités d�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
+source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '223'
 ht-degree: 8%
 ---
 # Notes de mise à jour {#release-notes}
 
 Découvrez les nouvelles fonctionnalités et mises à jour d’Adobe CX Enterprise Coworker. Examinez chaque version par date.
+
+**En rapport :** [[!UICONTROL Notes de mise à jour de collègues pour les équipes]](../coworker-for-teams/release-notes.md).
 
 ## 10 Décembre 2026 {#december-10-2026}
 
@@ -28,10 +30,6 @@ Utilisez un collègue dans la langue prise en charge et traduisez le contenu pou
 | Fonctionnalité | Description |
 | --- | --- |
 | Préparation mondiale | Utilisez une expérience de produit localisée, discutez avec des collègues dans les langues prises en charge et traduisez du texte et du texte enrichi. L’interface et les langues de conversation incluent l’anglais, l’espagnol, le français, l’allemand, l’italien, le portugais brésilien, le chinois simplifié, le chinois traditionnel, le japonais et le coréen. La compétence Localisation de contenu prend en charge 21 langues, répertoriées sous [langues de traduction prises en charge](/help/global-readiness.md#supported-translation-languages). Un collègue vérifie les paires de traduction prises en charge avant de les traduire. Pour plus d&#39;informations, consultez la [disponibilité linguistique](/help/global-readiness.md#language-availability). En savoir plus sur la [préparation globale](/help/global-readiness.md). |
-
-## Notes de mise à jour de Collègue pour les équipes {#coworker-release-notes}
-
-* Consultez les notes de mise à jour de [[!UICONTROL Coworker for Teams]](../coworker-for-teams/release-notes.md) pour connaître les améliorations et correctifs apportés aux fonctionnalités. Les versions sont diffusées en continu.
 
 ## Notes de mise à jour centrales de CX Enterprise {#cx-enterprise-release-notes}
 
