@@ -4,9 +4,9 @@ title: Création d’une campagne par e-mail
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '1169'
+source-wordcount: '1168'
 ht-degree: 1%
 ---
 # Créer une campagne par e-mail {#create-an-email-campaign}
@@ -122,27 +122,37 @@ Cliquez sur **Paramètres de l’expéditeur** pour utiliser les boutons d’IA 
 
 **Vue bureau et vue mobile**
 
-Select l’icône pour appareil mobile ou bureau pour voir comment votre e-mail s’affichera dans chaque format et apportez les modifications nécessaires.
+Select l’icône du poste de travail ou de l’appareil mobile pour afficher le rendu de votre e-mail dans chaque format et apportez les modifications nécessaires.
+
+![](./assets/create-an-email-campaign-5.png)
 
 **Historique des versions**
 
 Cliquez sur l’icône Historique des versions pour passer en revue toutes les versions précédentes de votre e-mail et revenir à l’une d’elles si vous le souhaitez.
 
+![](./assets/create-an-email-campaign-6.png)
+
 **Générer des images et du texte**
 
 Select une image ou un corps de texte et cliquez sur l’icône d’IA pour générer ou régénérer le contenu.
 
-Images : saisissez une invite pour créer ou modifier une image pour vous.
+**Images** : saisissez une invite pour créer ou modifier une image pour vous.
 
-Texte : raccourcissez ou allongez le texte, mettez-le à jour ou réécrivez-le complètement. Vous pouvez également saisir des instructions personnalisées.
+![](./assets/create-an-email-campaign-7.png)
+
+**Texte** : raccourcissez ou allongez le texte, mettez-le à jour ou faites-le réécrire complètement. Vous pouvez également saisir des instructions personnalisées.
+
+![](./assets/create-an-email-campaign-8.png)
 
 **Modifier des images dans Adobe Express**
 
 Utilisez Adobe Express pour modifier vos images dans Coworker pour les équipes. Vous pouvez l’utiliser avec ou sans licence .
 
-Utilisateurs disposant d’une licence : vous disposez d’un accès complet à l’éditeur web d’Adobe Express, ce qui vous permet d’ajuster les paramètres des ressources, de générer du contenu avec Firefly, d’ajouter du texte et d’appliquer des personnalisations supplémentaires. Pour plus d’informations, consultez la [documentation Adobe Express](https://helpx.adobe.com/fr/express/web.html).
+![](./assets/create-an-email-campaign-9.png)
 
-Utilisateurs sans licence : vous pouvez utiliser l’un des outils suivants :
+**Utilisateurs sous licence** : vous disposez d’un accès complet à l’éditeur web d’Adobe Express, ce qui vous permet d’ajuster les paramètres des ressources, de générer du contenu avec Firefly, d’ajouter du texte et d’appliquer des personnalisations supplémentaires. Pour plus d’informations, consultez la [documentation Adobe Express](https://helpx.adobe.com/express/web.html).
+
+**Utilisateurs sans licence** : vous pouvez utiliser l&#39;un des outils suivants :
 
 * Redimensionner l’image
 * Supprimer l’arrière-plan
@@ -157,7 +167,7 @@ Avant de lancer la campagne, envoyez-la vous-même afin de pouvoir la consulter 
 >
 >Actuellement, vous ne pouvez envoyer qu’un seul e-mail de test à vous-même, et un seul à la fois.
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## Étape 6 : lancer votre campagne
 
