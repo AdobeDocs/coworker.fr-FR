@@ -4,10 +4,10 @@ description: Découvrez les versions et les mises à jour de fonctionnalités d�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
 workflow-type: tm+mt
-source-wordcount: '281'
-ht-degree: 7%
+source-wordcount: '237'
+ht-degree: 8%
 ---
 # Notes de mise à jour {#release-notes}
 
@@ -29,12 +29,9 @@ Utilisez un collègue dans la langue prise en charge et traduisez le contenu pou
 | --- | --- |
 | Préparation mondiale | Utilisez une expérience de produit localisée, discutez avec des collègues dans les langues prises en charge et traduisez du texte et du texte enrichi. L’interface et les langues de conversation incluent l’anglais, l’espagnol, le français, l’allemand, l’italien, le portugais brésilien, le chinois simplifié, le chinois traditionnel, le japonais et le coréen. La compétence Localisation de contenu prend en charge 21 langues, répertoriées sous [langues de traduction prises en charge](/help/global-readiness.md#supported-translation-languages). Un collègue vérifie les paires de traduction prises en charge avant de les traduire. Pour plus d&#39;informations, consultez la [disponibilité linguistique](/help/global-readiness.md#language-availability). En savoir plus sur la [préparation globale](/help/global-readiness.md). |
 
-## Notes de mise à jour de mes collègues {#coworker-release-notes}
+## Notes de mise à jour de Collègue pour les équipes {#coworker-release-notes}
 
-Pour une couverture de mise à jour supplémentaire, sélectionnez les notes correspondant à l’expérience que vous utilisez.
-
-* [Notes de mise à jour de CX Enterprise Coworker](https://experienceleague.adobe.com/fr/docs/experience-platform/release-notes/latest#cx-enterprise-coworker) : améliorations et correctifs des fonctionnalités de conversation avec les collègues, répertoriés dans les notes de mise à jour d’Experience Platform.
-* [[!UICONTROL Notes de mise à jour de Coworker pour les équipes]](../coworker-for-teams/release-notes.md) : améliorations et correctifs des fonctionnalités de Coworker pour les équipes. Les versions sont diffusées en continu.
+* Consultez les notes de mise à jour de [[!UICONTROL Coworker for Teams]](../coworker-for-teams/release-notes.md) pour connaître les améliorations et correctifs apportés aux fonctionnalités. Les versions sont diffusées en continu.
 
 ## Notes de mise à jour centrales de CX Enterprise {#cx-enterprise-release-notes}
 
