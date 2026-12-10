@@ -4,9 +4,9 @@ description: Consultez les articles et vidéos nouveaux et mis à jour de la doc
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # Mises à jour de la documentation {#documentation-updates}
@@ -18,6 +18,7 @@ Utilisez cette page pour rechercher du contenu nouveau et substantiellement mis 
 **10 Décembre 2026**
 
 * Nouveau : [Gérer les crédits dans Coworker](../administration/manage-credits.md). Les administrateurs peuvent afficher l’utilisation du crédit de l’organisation et des utilisateurs, définir des limites de crédit mensuelles et comprendre les alertes et l’application lorsque les limites sont atteintes.
+* Mise à jour : [Workflows de conversation avec un collègue](../chat/use-cases/workflows.md). La section Campagnes orchestrées Journey Optimizer, désormais nommée Campagnes Journey Optimizer, répertorie également les compétences de gestion de campagne pour créer et gérer des campagnes déclenchées par action et API.
 
 **8 Décembre 2026**
 
