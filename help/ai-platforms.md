@@ -4,15 +4,24 @@ description: En savoir plus sur Adobe CX Enterprise Coworker pour les plateforme
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 86f96b905c83d202ba5adbc0781582e96f61883e
+source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
 workflow-type: tm+mt
-source-wordcount: '2157'
+source-wordcount: '2212'
 ht-degree: 1%
 ---
 
 # Adobe CX Enterprise Coworker pour les plateformes d’IA
 
 Utilisez Adobe CX Enterprise Coworker for AI Platform pour obtenir des informations marketing dans les outils d’IA que vous utilisez déjà. Posez vos questions en langage naturel sans changer d&#39;outil. Recherchez le produit répertorié comme Adobe CX Enterprise Coworker dans chaque plateforme.
+
+>[!IMPORTANT]
+>
+>Le Beta MCP [!DNL Real-Time CDP] prend fin le 31 janvier 2027. Passée cette date, vous ne pouvez plus connecter les clients MCP au serveur Beta.
+>
+>Pour continuer à travailler avec [!DNL Real-Time CDP], utilisez [!DNL Adobe CX Enterprise Coworker for AI Platforms].
+>Examinez les [conditions préalables](#prerequisites) et les [instructions de configuration](#set-up-coworker) pour [!DNL Claude], [!DNL ChatGPT] ou [!DNL Microsoft Copilot].
+>
+>Cet avis s&#39;applique uniquement à [!DNL Real-Time CDP] MCP Beta, et non à [!DNL Adobe CX Enterprise Coworker].
 
 Recherchez les plateformes disponibles et leurs instructions de configuration dans [Configuration de Coworker](#set-up-coworker).
 
@@ -50,7 +59,7 @@ Utilisez Coworker dans les plateformes d’IA pour accélérer les workflows mar
 
 ## Configurer un collègue {#set-up-coworker}
 
-Sélectionnez une plateforme disponible pour obtenir des instructions de configuration. Après la configuration, essayez les [invites d&#39;exemple](#example-prompts).
+Select est une plateforme disponible pour les instructions de configuration. Après la configuration, essayez les [invites d&#39;exemple](#example-prompts).
 
 * [Copilote Microsoft](#microsoft-365-copilot)
 * [ChatGPT](#chatgpt)
@@ -138,11 +147,11 @@ Votre administrateur doit approuver Coworker avant de l’ajouter.
 
    ![Navigation Claude avec Personnaliser mise en surbrillance.](./assets/ai-platforms/claude/claude-customize.png)
 
-1. Sélectionnez **[!UICONTROL Connecteurs]**, puis **[!UICONTROL Découvrir]** et utilisez **[!UICONTROL Rechercher]** pour rechercher Adobe CX Enterprise Coworker.
+1. Select **[!UICONTROL Connecteurs]**, puis **[!UICONTROL Découvrir]** et utiliser **[!UICONTROL Rechercher]** pour rechercher Adobe CX Enterprise Coworker.
 
    ![Claude Personnaliser la page avec l&#39;onglet Connecteurs en surbrillance et le catalogue Discover ouvert.](./assets/ai-platforms/claude/claude-connectors.png)
 
-1. Sélectionnez **[!UICONTROL Adobe CX Enterprise Coworker]**, puis **[!UICONTROL Se connecter à Claude]**.
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**, puis sélectionnez **[!UICONTROL Se connecter à Claude]**.
 
    ![Détails du connecteur Adobe CX Enterprise Coworker dans Claude avec Se connecter à Claude mis en surbrillance.](./assets/ai-platforms/claude/claude-connect-coworker.png)
 
@@ -182,7 +191,7 @@ Une fois que votre administrateur vous a publié le dossier Coworker, ouvrez-le 
 
 1. Dans [!DNL Gemini Enterprise], accédez au catalogue **[!UICONTROL Agents]**.
 1. Recherchez Adobe CX Enterprise Coworker.
-1. Sélectionnez **[!UICONTROL Adobe CX Enterprise Coworker]** et saisissez une invite pour commencer.
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]** et saisissez une invite de prise en main.
 
 Pour obtenir des idées, explorez les [cas d’utilisation clés](#key-use-cases) et les [invites d’exemple](#example-prompts).
 
@@ -238,7 +247,7 @@ Connectez un collègue à l’aide d’OAuth, puis authentifiez-vous avec votre 
 
    ![IBM watsonx Orchestrer les paramètres de connexion avec l’authentification du code d’autorisation OAuth2 et l’adresse du serveur Coworker.](./assets/ai-platforms/ibm/ibm-add-connection.png){width="700"}
 
-1. Sélectionnez **[!UICONTROL PKCE]** et **[!UICONTROL Informations d’identification du membre]**, puis sélectionnez **[!UICONTROL Suivant]**.
+1. Select **[!UICONTROL PKCE]** et **[!UICONTROL informations d&#39;identification de membre]**, puis sélectionnez **[!UICONTROL Suivant]**.
 1. Terminez **[!UICONTROL Configurer l’environnement actif]**, puis sélectionnez **[!UICONTROL Terminer]** pour enregistrer la connexion.
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
@@ -248,8 +257,8 @@ Connectez un collègue à l’aide d’OAuth, puis authentifiez-vous avec votre 
 Ajoutez les informations d’identification de votre membre pour authentifier la connexion à votre identité Adobe.
 
 1. Accédez à **[!UICONTROL Paramètres]** > **[!UICONTROL Informations d’identification de membre]**, puis sélectionnez **[!UICONTROL Ajouter des informations d’identification de membre]**.
-1. Sélectionnez votre connexion de collègue et passez à **[!UICONTROL Définir les informations d’identification]**.
-1. Sélectionnez **[!UICONTROL Se connecter et enregistrer]**, puis connectez-vous avec vos informations d’identification Adobe lorsque vous y êtes invité.
+1. Select votre connexion à Coworker et passer à **[!UICONTROL Définir les informations d’identification]**.
+1. Select **[!UICONTROL Connectez-vous et enregistrez]**, puis connectez-vous avec vos informations d’identification Adobe lorsque vous y êtes invité.
 1. Revenez à [!DNL IBM watsonx Orchestrate] et confirmez que vos informations d’identification ont bien été ajoutées.
 
 #### Enregistrement du serveur MCP {#ibm-register-server}
@@ -266,7 +275,7 @@ Enregistrez un collègue via le protocole MCP (Model Context Protocol) pour impo
    | [!UICONTROL URL du serveur MCP] | `https://mcp.coworker.experience.adobe.io` |
    | [!UICONTROL Connexion] | Connexion de collègue que vous avez authentifiée. |
 
-1. Sélectionnez **[!UICONTROL Enregistrer]** et attendez la fin de l&#39;enregistrement du serveur et de l&#39;importation de l&#39;outil.
+1. Select **[!UICONTROL Inscrivez-vous]** et attendez la fin de l&#39;enregistrement du serveur et de l&#39;importation de l&#39;outil.
 
    ![IBM watsonx Orchestrer l’enregistrement du serveur Coworker avec le transport HTTP diffusable et la connexion authentifiée.](./assets/ai-platforms/ibm/ibm-register-mcp.png){width="700"}
 
@@ -276,8 +285,8 @@ Ajoutez les outils importés à votre agent, puis testez la connexion avant de d
 
 1. Accédez à **[!UICONTROL Inventaire actif]** > **[!UICONTROL Agents]** et ouvrez l’agent que vous souhaitez configurer.
 1. Dans **[!UICONTROL Build]**, sélectionnez **[!UICONTROL Outils]**, puis **[!UICONTROL Ajouter un outil]**.
-1. Sélectionnez **[!UICONTROL Serveur MCP]** et recherchez les outils sur le serveur Coworker enregistré.
-1. Sélectionnez les outils Coworker dont vous avez besoin, puis sélectionnez **[!UICONTROL Ajouter à l&#39;agent]**.
+1. Select **[!UICONTROL Serveur MCP]** et recherchez les outils sur le serveur Coworker enregistré.
+1. Select les outils Coworker dont vous avez besoin, puis sélectionnez **[!UICONTROL Ajouter à l&#39;agent]**.
 1. Saisissez une invite dans **[!UICONTROL Aperçu du brouillon]** et vérifiez la réponse pour confirmer que la connexion fonctionne.
 
 Pour obtenir des idées, explorez les [cas d’utilisation clés](#key-use-cases) et les [invites d’exemple](#example-prompts).
@@ -295,8 +304,8 @@ Confirmez les paramètres de votre client OAuth auprès de votre représentant A
 Installez le service MCP Coworker à partir de [!DNL Databricks Marketplace].
 
 1. Dans [!DNL Databricks], accédez à **[!UICONTROL Marketplace]** et recherchez Adobe Coworker.
-1. Sélectionnez **[!UICONTROL Adobe CX Enterprise Coworker]**, puis **[!UICONTROL Installer]**.
-1. Sélectionnez un **[!UICONTROL catalogue]** et un **[!UICONTROL schéma]**, puis saisissez un **[!UICONTROL nom de service MCP]**.
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**, puis sélectionnez **[!UICONTROL Installer]**.
+1. Select un **[!UICONTROL catalogue]** et un **[!UICONTROL schéma]**, puis saisissez un **[!UICONTROL nom de service MCP]**.
 1. Conservez les paramètres de connexion fournis par la liste, y compris les valeurs suivantes.
 
    | Champ | Valeur |
@@ -330,7 +339,7 @@ Vérifiez que votre connecteur est disponible avant de poser des questions dans 
 
    ![Connecteur Coworker dans Databricks Genie One affichant le statut Connecté, les outils disponibles et les paramètres d&#39;approbation des outils.](./assets/ai-platforms/databricks/databricks-connectors.png){width="700"}
 
-1. Sélectionnez **[!UICONTROL Nouvelle conversation]** et saisissez une invite, par exemple « À l’aide d’Adobe Coworker, répertoriez les audiences publiées ».
+1. Select **[!UICONTROL Nouvelle conversation]** et saisissez une invite, par exemple « À l’aide d’Adobe Coworker, répertoriez les audiences publiées ».
 
 Pour obtenir des idées, explorez les [cas d’utilisation clés](#key-use-cases) et les [invites d’exemple](#example-prompts).
 
