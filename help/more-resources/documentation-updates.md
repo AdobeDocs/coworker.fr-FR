@@ -4,16 +4,20 @@ description: Consultez les articles et vidéos nouveaux et mis à jour de la doc
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 1%
+source-wordcount: '608'
+ht-degree: 0%
 ---
 # Mises à jour de la documentation {#documentation-updates}
 
 Utilisez cette page pour rechercher du contenu nouveau et substantiellement mis à jour dans la documentation de CX Enterprise Coworker. Les mises à jour sont répertoriées par mois, les plus récentes en premier. Pour les modifications du produit apportées à Coworker for team, consultez les [notes de mise à jour de Coworker for team](../coworker-for-teams/release-notes.md).
 
 ## Décembre 2026 {#dec-2026}
+
+**10 Décembre 2026**
+
+* Nouveau : [Gérer les crédits dans Coworker](../administration/manage-credits.md). Les administrateurs peuvent afficher l’utilisation du crédit de l’organisation et des utilisateurs, définir des limites de crédit mensuelles et comprendre les alertes et l’application lorsque les limites sont atteintes.
 
 **8 Décembre 2026**
 
