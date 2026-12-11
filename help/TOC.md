@@ -6,9 +6,9 @@ description: En savoir plus sur les outils d’IA de CX Enterprise. Améliorez v
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
 workflow-type: tm+mt
-source-wordcount: '420'
+source-wordcount: '426'
 ht-degree: 21%
 ---
 
@@ -57,6 +57,7 @@ ht-degree: 21%
     - Intégration des données {#data-onboarding}
       - {hide-from-toc}[Intégration des données avec un collègue](./agents/data-onboarding-skill.md)
     - Data Management {#data-management}
+      - [Préparation et gestion des données avec SQL](./chat/use-cases/data-management/sql-data-prep.md)
       - [Gestion de la rétention du lac de données](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - Audiences {#audiences}
       - [Évaluation de l’intégrité de la plateforme et création d’audiences](./chat/use-cases/audiences/create-audience-from-natural-language.md)
