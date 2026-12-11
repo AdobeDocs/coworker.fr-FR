@@ -4,9 +4,9 @@ title: Workflows de conversation avec un collègue
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
+source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
 workflow-type: tm+mt
-source-wordcount: '9476'
+source-wordcount: '9619'
 ht-degree: 8%
 ---
 # Workflows de conversation avec un collègue {#use-cases}
@@ -36,9 +36,9 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 **Informations connexes**
 
-* [Fonctionnalités d’agent dans AEM : Expérience de marque - Production d’expérience - Sites](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
+* [Fonctionnalités d’agent dans AEM : Expérience de marque - Production d’expérience - Sites](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
 
-* [Fonctionnalités d’agent dans AEM : Expérience de marque - Production d’expérience - Forms](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
+* [Fonctionnalités d’agent dans AEM : Expérience de marque - Production d’expérience - Forms](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
 
 ### Développement
 
@@ -53,7 +53,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 **Informations connexes**
 
-* [Fonctionnalités des agents dans AEM : Expérience de marque - Développement](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
+* [Fonctionnalités des agents dans AEM : Expérience de marque - Développement](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
 
 ### Intégration
 
@@ -66,7 +66,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 **Informations connexes**
 
-* [Fonctionnalités d’agent dans AEM : expérience de marque - intégration](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
+* [Fonctionnalités d’agent dans AEM : expérience de marque - intégration](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
 
 ## Conseiller d’accès
 
@@ -81,7 +81,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 **Informations connexes**
 
-* [Fonctionnalités d’agent dans AEM : conseiller d’accès - découverte de contenu](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
+* [Fonctionnalités d’agent dans AEM : conseiller d’accès - découverte de contenu](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
 
 ### Optimisation du contenu
 
@@ -93,7 +93,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 **Informations connexes**
 
-* [Fonctionnalités d’agent dans AEM : gestionnaire de contenu - Optimisation du contenu](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
+* [Fonctionnalités d’agent dans AEM : gestionnaire de contenu - Optimisation du contenu](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
 
 ## Gouvernance de marque
 
@@ -106,7 +106,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 
 **Informations connexes**
 
-* [Fonctionnalités d’agent dans AEM : gouvernance de marque](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
+* [Fonctionnalités d’agent dans AEM : gouvernance de marque](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
 
 ## Informations sur les données
 
@@ -131,6 +131,7 @@ La discussion avec les collègues vous permet d&#39;interroger, d&#39;analyser e
 | Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
 | [Créer des audiences à partir du langage naturel](audiences/create-audience-from-natural-language.md) | Orchestrez la création d’audiences étape par étape avec l’approbation de l’utilisateur à chaque phase. Cela inclut les audiences B2C et B2B. | `audience-creation-flow` | Real-Time CDP | « Créer une audience d’utilisateurs ayant effectué des achats au cours des 30 derniers jours » <br> « Créer un segment pour les membres du programme de fidélité à forte valeur ajoutée en Californie » |
+| Création d’une audience avec SQL (disponibilité limitée) | Définissez l’appartenance à l’audience à l’aide de SQL dans les jeux de données du lac de données, estimez la taille de l’audience, créez des audiences avec approbation utilisateur et planifiez des actualisations d’appartenance récurrentes | <!-- TODO: Confirm skill name --> | Adobe Experience Platform, Real-Time CDP | « Créer une audience de clients dont la valeur de commande moyenne se situe dans les 10 % supérieurs de leur région » <br> « Créer une audience de clients qui ont acheté au cours des 90 derniers jours, mais pas au cours des 30 derniers jours » <br> « Actualiser cette audience tous les lundis » |
 | Création de définitions PQL | Assembler les définitions d’audience à partir des propriétés XDM, des événements comportementaux ou des audiences existantes ; prendre en charge l’agrégation et les fenêtres temporelles | `segment-definition-assembly` | Real-Time CDP | « Création d&#39;un PQL pour les personnes qui ont consulté plus de 3 produits mais n&#39;ont pas effectué d&#39;achats » <br> « Ajouter une période de 7 jours à ma condition d&#39;événement » |
 | Rechercher et trouver des audiences | Recherche d’audiences par identifiant, nom et recherche sémantique ; détection des doublons et analyse des chevauchements ; recherche d’audiences en fonction de la définition de segment | `audience-search` | Real-Time CDP | « Rechercher toutes les audiences de fidélité » <br> « Existe-t-il un doublon de mon audience « Acheteurs de vacances » ? » |
 | Estimer la taille de l’audience | Estimer la portée du profil pour une expression PQL à l’aide de l’API de prévisualisation Adobe Experience Platform avec interrogation | `audience-size-estimate` | Real-Time CDP | « Quelle est la taille de cette audience ? » <br> « Estimer la portée de cette expression PQL » |
@@ -220,7 +221,7 @@ Utilisez le Module de conversation des collègues pour gérer les objets de pris
 
 >[!AVAILABILITY]
 >
->Process Manager est dans la version **bêta**. Pour en savoir plus sur Process Manager, lisez la [présentation de Process Manager](https://experienceleague.adobe.com/fr/docs/experience-platform/process-manager/home).
+>Process Manager est dans la version **bêta**. Pour en savoir plus sur Process Manager, lisez la [présentation de Process Manager](https://experienceleague.adobe.com/en/docs/experience-platform/process-manager/home).
 
 | Workflow | Description | Compétences | Application | Exemples de prompts |
 | --- | --- | --- | --- | --- |
@@ -307,8 +308,8 @@ Utilisez la discussion avec vos collègues pour rechercher et mettre à jour des
 **Informations connexes**
 
 * [Prise en main d&#39;Adobe Campaign](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/get-started){target="_blank"} fournit un aperçu d&#39;Adobe Campaign v8.
-* [Utiliser l&#39;IA](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
-* [Utiliser l’IA dans Campaign Web](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/start/ai-features){target="_blank"} explique comment ouvrir un collègue depuis Campaign Web et répertorie les invites suggérées.
+* [Utiliser l&#39;IA](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
+* [Utiliser l’IA dans Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} explique comment ouvrir un collègue depuis Campaign Web et répertorie les invites suggérées.
 
 ## Optimisation
 
@@ -358,7 +359,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 | Résolution d’entité et liaison | Utilisez la recherche sémantique et lexicale pour résoudre les mentions d’entité sur les entités Experience Platform réelles et découvrir les champs XDM. | `entity-linking` | Adobe Experience Platform | « Résoudre &#39;Acheteurs de vacances&#39; sur une audience réelle » <br> « Me trouver les champs liés à l&#39;historique des achats » |
 | Gestion des compétences personnalisées | Enregistrer, modifier ou supprimer les compétences réutilisables détenues par l’utilisateur qui persistent entre les sessions | `manage-skill` | Toutes les applications éligibles | « Enregistrer ce workflow en tant que compétence » <br> « Supprimer ma compétence de rapport hebdomadaire » <br> « Transformer ceci en une compétence réutilisable » |
 | Surveillance de la capacité de diffusion en continu et des violations | Vérifiez l’utilisation, la capacité et le statut de violation du streaming actuel et historique sur les sandbox | `observability-streaming-capacity`, `observability-streaming-usage`, `observability-capacity-breaches` | Adobe Experience Platform | « Quelle est ma capacité de diffusion en continu actuelle dans mon sandbox actuel ? » <br> « Mon sandbox actuel a-t-il dépassé les limites de capacité la semaine dernière ? » |
-| [Afficher les résultats de l’évaluation du contrôle de l’intégrité](https://experienceleague.adobe.com/fr/docs/experience-platform/run-and-operate/health-checks/overview) | Affichez la dernière évaluation du contrôle de l’intégrité de votre sandbox, explorez un contrôle ayant échoué et consultez les entités affectées | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | « Quel est le problème dans mon sandbox ? » <br> « Parlez-moi de ma dernière évaluation du contrôle de l’intégrité » <br> « Quels sont les problèmes liés à la vérification de la description de l’espace de noms personnalisé ? » |
+| [Afficher les résultats de l’évaluation du contrôle de l’intégrité](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/health-checks/overview) | Affichez la dernière évaluation du contrôle de l’intégrité de votre sandbox, explorez un contrôle ayant échoué et consultez les entités affectées | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | « Quel est le problème dans mon sandbox ? » <br> « Parlez-moi de ma dernière évaluation du contrôle de l’intégrité » <br> « Quels sont les problèmes liés à la vérification de la description de l’espace de noms personnalisé ? » |
 | Résoudre les problèmes de contrôle de l’intégrité | Correction des problèmes d’espace de noms d’identité, de politique de fusion et de schéma signalés directement dans le chat, avec votre approbation avant toute modification | `rao-remediate-identity-namespace-description`, `rao-remediate-merge-policy-duplicate-name`, `rao-remediate-missing-audit-field-group`, `rao-remediate-default-merge-policy-naming` | Adobe Experience Platform | « Correction des descriptions des espaces de noms d’identité » <br> « Correction des noms de politiques de fusion en double » <br> « Correction des schémas sans le groupe de champs d’audit » <br> « Correction des noms de politiques de fusion par défaut » |
 
 ## Gestion des données
@@ -367,6 +368,7 @@ Utilisez le Module de conversation des collègues pour parcourir, analyser et pl
 | --- | --- | --- | --- | --- |
 | [Trouvez des données qu’il vaut la peine d’optimiser ou de nettoyer](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Déterminez si vos données d’événement d’expérience peuvent être optimisées en faisant apparaître vos jeux de données les plus volumineux, les moins utilisés ou oubliés comme candidats au nettoyage ou à une politique de conservation du lac de données | `List datasets` | Adobe Experience Platform | « J’ai le sentiment que mes données peuvent être optimisées » <br> « M’aider à comprendre la valeur de mes données » <br> « Optimiser mes données de sandbox » <br> « Nettoyer mes jeux de données sandbox » |
 | [Examiner l’utilisation et gérer la rétention d’un jeu de données](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Une fois que vous avez trouvé un jeu de données qui mérite d’être examiné de plus près, découvrez dans quelle mesure il est utilisé, modélisez l’impact d’une politique potentielle de rétention du lac de données et définissez, modifiez ou supprimez cette politique lorsque vous êtes prêt, avec votre examen et votre approbation avant toute modification | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | « Dans quelle mesure mon jeu de données d’événements web est-il utilisé ? » <br> « Quel serait l’impact si je définissais une période de conservation de 60 jours sur ce jeu de données ? » |
+| [Préparation et gestion des données avec SQL](./data-management/sql-data-prep.md) | Générer du langage SQL à partir du langage naturel, prévisualiser les résultats des requêtes, optimiser les requêtes existantes, diagnostiquer et corriger les erreurs SQL et planifier des requêtes récurrentes avec des alertes | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | « Écrire une requête SQL pour résumer l’engagement client par type d’événement » <br> « Optimiser cette requête sans modifier ses résultats » <br> « Diagnostiquer et corriger cette erreur SQL » <br> « Planifier cette requête pour qu’elle s’exécute tous les jours et m’alerter en cas d’échec » |
 
 ## Outil Sandbox
 
