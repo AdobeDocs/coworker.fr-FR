@@ -31,7 +31,7 @@ Vous pouvez identifier les jeux de données à utiliser dans votre requête. Si 
 
 Une fois que Coworker a généré ou mis à jour le code SQL, vous pouvez continuer la conversation pour prévisualiser les résultats, affiner la requête, l’enregistrer ou la planifier pour une exécution récurrente.
 
-Pour obtenir des conseils sur l’utilisation de l’interface Coworker, consultez le [Guide de l’interface utilisateur Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Pour obtenir des conseils sur l’utilisation de l’interface Coworker, consultez le [Guide de l’interface utilisateur Coworker](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide).
 
 ## Fonctionnalités prises en charge {#supported-capabilities}
 
@@ -58,7 +58,7 @@ Par exemple, vous pouvez effectuer les opérations suivantes :
 
 Un collègue peut poser des questions de suivi lorsque des informations supplémentaires sont nécessaires, par exemple pour identifier le jeu de données approprié ou confirmer le fuseau horaire d’un planning.
 
-Un aperçu de requête renvoie jusqu’à cinq lignes. Pour exécuter et utiliser des requêtes directement dans Experience Platform, consultez le [guide de l’interface utilisateur de Query Editor](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide).
+Un aperçu de requête renvoie jusqu’à cinq lignes. Pour exécuter et utiliser des requêtes directement dans Experience Platform, consultez le [guide de l’interface utilisateur de Query Editor](https://experienceleague.adobe.com/fr/docs/experience-platform/query/ui/user-guide).
 
 <!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
 
@@ -116,7 +116,7 @@ Si la requête fournie est déjà optimisée, Coworker peut déterminer qu’auc
 
 Le code SQL généré par la fonctionnalité de création SQL est déjà optimisé. Vous n’avez pas besoin d’envoyer le code SQL nouvellement généré séparément pour l’optimisation.
 
-Pour connaître la syntaxe SQL et les commandes prises en charge, consultez la [référence SQL de Query Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview).
+Pour connaître la syntaxe SQL et les commandes prises en charge, consultez la [référence SQL de Query Service](https://experienceleague.adobe.com/fr/docs/experience-platform/query/sql/overview).
 
 ### Diagnostic et correction des erreurs SQL {#diagnose-sql-errors}
 
@@ -159,7 +159,7 @@ Après avoir confirmé les détails de planification requis, Coworker renvoie un
 
 ![Réponse d&#39;un collègue confirmant une requête SQL planifiée, y compris le modèle enregistré, le planning, le fuseau horaire, la date de fin, le statut du planning et l&#39;alerte d&#39;échec.](../../assets/sql-data-prep/schedule-query.png)
 
-Pour obtenir des informations détaillées sur les plannings de requête, les paramètres de périodicité, les jeux de données de sortie et les alertes, consultez [Plannings de requête](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules).
+Pour obtenir des informations détaillées sur les plannings de requête, les paramètres de périodicité, les jeux de données de sortie et les alertes, consultez [Plannings de requête](https://experienceleague.adobe.com/fr/docs/experience-platform/query/ui/query-schedules).
 
 ## Étapes suivantes {#next-steps}
 
@@ -171,6 +171,6 @@ Pour obtenir des informations détaillées sur les plannings de requête, les pa
 Pour plus d’informations sur les fonctionnalités de Data Distiller et de Query Service sous-jacentes, consultez les guides suivants :
 
 - [Présentation de Data Distiller](https://experienceleague.adobe.com/fr/docs/experience-platform/query/data-distiller/overview)
-- [Guide de l’interface utilisateur de Query Editor](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [Plannings de requête](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [Référence SQL de Query Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [Guide de l’interface utilisateur de Query Editor](https://experienceleague.adobe.com/fr/docs/experience-platform/query/ui/user-guide)
+- [Plannings de requête](https://experienceleague.adobe.com/fr/docs/experience-platform/query/ui/query-schedules)
+- [Référence SQL de Query Service](https://experienceleague.adobe.com/fr/docs/experience-platform/query/sql/overview)
