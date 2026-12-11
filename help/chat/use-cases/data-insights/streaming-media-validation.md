@@ -1,9 +1,37 @@
 ---
 title: Validation de la mise en œuvre de Streaming Media avec un collègue
 description: Découvrez comment la compétence Validation des médias en flux continu de Coworker vérifie votre configuration, vos sessions et vos journaux pour confirmer que votre implémentation effectue correctement le suivi.
-source-git-commit: b54085a497ca4bbf0003d5837d816206a4d40396
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23121
+TQID: 'https://experienceleague.adobe.com/SgVOzZ1T6dKZh4NKLsYe-oA47NLZnwTXllNWbOx1f6A'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 31a10710-3859-52ec-a69b-235956be51c2
+    internal-label: Chat
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '1304'
+source-wordcount: '1312'
 ht-degree: 2%
 ---
 
@@ -17,7 +45,7 @@ Si vous implémentez ou résolvez les problèmes liés au suivi des médias en f
 >
 >Tenez compte des points suivants :
 >
->* Cette compétence fait partie d’un workflow plus large et facultatif : étapes d’implémentation ou de mise à niveau personnalisées (voir [Planifier votre implémentation avec des collègues](./implementation-guide.md)), implémentation (voir [Générer une liste de contrôle d’implémentation avec des projets de collègues](./intelligent-checklist.md)) et validation (cette compétence). Vous n’avez pas besoin d’utiliser les trois étapes. Par exemple, vous pouvez valider votre mise en œuvre des médias en flux continu sans jamais générer de plan ou de liste de contrôle.
+>* Cette compétence fait partie d’un workflow plus vaste et facultatif : étapes d’implémentation ou de mise à niveau personnalisées (voir [Planifier votre implémentation avec un collègue](./implementation-guide.md)), implémentation (voir [Générer une liste de contrôle d’implémentation avec des projets de collègue](./intelligent-checklist.md)) et validation (cette compétence). Vous n’avez pas besoin d’utiliser les trois étapes. Par exemple, vous pouvez valider votre mise en œuvre des médias en flux continu sans jamais générer de plan ou de liste de contrôle.
 >* Cette compétence valide et diagnostique les problèmes. Cela ne corrige pas votre configuration ou vos données. Utilisez ses résultats pour guider votre propre remédiation.
 
 Utilisez cette compétence pour :
@@ -33,6 +61,10 @@ Utilisez cette compétence pour :
   Cette fonctionnalité est actuellement en disponibilité limitée.
 
 * Obtenez un contrôle d’intégrité global avec une seule invite, aucun ID de session ni journal requis, qui regroupe votre configuration et un échantillon de sessions récentes.
+
+## Planification, implémentation et validation d’une implémentation de Streaming Media
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
 
 ## Avant de commencer
 
@@ -56,16 +88,16 @@ Avant d’utiliser cette compétence, tenez compte des points suivants :
 
 * **Diagnostic uniquement** : cette compétence ne corrige pas votre configuration ou vos données. Il identifie les problèmes; vous faites le changement.
 * **Médias en flux continu uniquement** : cette compétence couvre les implémentations de médias en flux continu sur Edge Network. Les jeux de données non multimédias et les implémentations web ou d’applications Analytics standard sont couverts par d’autres compétences de validation de Coworker.
-* **À la demande uniquement** : cette compétence n’assure pas de surveillance en temps réel ou continue. Exécutez-le lorsque vous souhaitez effectuer une vérification plutôt que comme une alerte continue.
-* **Pas de robot d&#39;exploration intégré** : cette compétence n’explore pas votre site ou votre application pour vous. Si vous souhaitez valider la couverture telle qu’explorée, fournissez une sortie de robot d&#39;exploration ou de navigateur découplé comme preuve.
+* **À la demande uniquement** : cette compétence n’offre pas de surveillance en temps réel ou continue. Exécutez-le lorsque vous souhaitez effectuer une vérification plutôt que comme une alerte continue.
+* **Aucun robot d&#39;exploration intégré** : cette compétence n&#39;explore pas votre site ou votre application. Si vous souhaitez valider la couverture telle qu’explorée, fournissez une sortie de robot d&#39;exploration ou de navigateur découplé comme preuve.
 * **Implémentations Edge Network uniquement** : les chemins d’implémentation Media SDK hérités et Analytics uniquement ne sont pas pris en charge.
-* **Des fonctionnalités plus larges ne sont pas encore incluses** : la validation des événements en direct et du flux de pulsation, la validation des playbooks ou des scénarios des clients, un cumul des tableaux de bord historiques multi-plateformes et la validation de l’activation de Real-Time CDP ou de Adobe Journey Optimizer en aval sont prévus pour les versions ultérieures.
+* **Les fonctionnalités plus larges ne sont pas encore incluses** : la validation des événements en direct et du flux de pulsation, la validation des playbooks ou des scénarios des clients, un cumul des tableaux de bord historiques multi-plateformes et la validation de l’activation de Real-Time CDP ou de Adobe Journey Optimizer en aval sont prévus pour les versions ultérieures.
 
 ## Démarrer une session de validation
 
 1. Connectez-vous à un collègue.
 
-1. Sélectionnez **[!UICONTROL Nouvelle conversation]**.
+1. Select **[!UICONTROL Nouvelle conversation]**.
 
 1. Dans le champ de texte, décrivez ce que vous souhaitez valider. Par exemple :
 
@@ -133,7 +165,7 @@ Chaque mode renvoie les résultats dans un format adapté à votre validation.
 
 Une carte de performance de réussite/échec par bond couvrant le flux de données, le schéma XDM, le jeu de données, la vue de données Customer Journey Analytics et les règles de champ dérivées ou de préparation des données. Un collègue identifie le premier tronçon défaillant comme la cause principale probable.
 
-**Résultats de la validation ID de session**
+**Résultats de la validation de l’ID de session**
 
 Un résumé des rapports Customer Journey Analytics uniquement, comprenant l’ID de session, les métadonnées du contenu, le nombre de lignes par type d’événement, les valeurs des mesures clés et une note d’intégrité. En cas d’écart, Coworker identifie si cela s’est produit lors de l’ingestion du jeu de données ou à l’étape de mappage Customer Journey Analytics.
 
@@ -141,7 +173,7 @@ Un résumé des rapports Customer Journey Analytics uniquement, comprenant l’I
 >
 >Les ID de session et les valeurs d’identité authentifiées sont exclus par défaut de tout résumé exporté ou partagé.
 
-**Résultats de la validation basés sur le journal**
+**Résultats de la validation basée sur le journal**
 
 Validation de la structure et du séquencement du journal chargé, couvrant les modèles de point d’entrée, les codes de réponse, l’ordre des événements et la cadence de ping. Les états du collègue qui s’exécutaient à confiance totale, ceux qui s’exécutaient à confiance réduite et ceux qui étaient ignorés, selon que vous avez fourni une capture de journal complète ou une liste d’URL plus simple.
 
@@ -153,7 +185,7 @@ Un seul état consolidé intitulé « Configuration + Données disponibles », c
 
 Chaque mode est mappé à un moteur dédié :
 
-* **Moteur de validation de configuration** : lit la configuration de votre flux de données, de votre schéma XDM, de votre jeu de données et de votre vue de données Customer Journey Analytics, et l’évalue par rapport à un ensemble fixe de points de contrôle.
+* **Moteur de validation de la configuration** : lit la configuration de votre flux de données, de votre schéma XDM, de votre jeu de données et de votre vue de données Customer Journey Analytics et l’évalue par rapport à un ensemble fixe de points de contrôle.
 * **Moteur de vérification croisée de session** : étant donné un ID de session, interroge votre jeu de données et la vue de données Customer Journey Analytics, calcule le nombre et le type de lignes attendus pour cette session et compare les résultats réels à chaque saut.
-* **Analyseur de journaux et programme de validation** : analyse le journal ou la liste d’URL chargés, reconstruit la séquence et le minutage des requêtes et applique des contrôles structurels, de séquencement et de couche réseau.
-* **Moteur d’agrégation des tableaux de bord** : exécute le moteur de validation de configuration et une exécution échantillonnée du moteur de vérification croisée de session, et les combine en un seul statut lorsque vous n’avez pas fourni d’ID de session, de journal ou de playbook.
+* **Analyseur de journaux et programme de validation** : analyse la liste de journaux ou d’URL chargée, reconstruit la séquence et le minutage des requêtes et applique des contrôles structurels, de séquencement et de couche réseau.
+* **Moteur d’agrégation de tableaux de bord** : exécute le moteur de validation de configuration et une exécution échantillonnée du moteur de vérification croisée de session, et les combine en un seul statut lorsque vous n’avez pas fourni d’ID de session, de journal ou de playbook.

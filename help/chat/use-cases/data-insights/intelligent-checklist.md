@@ -1,9 +1,29 @@
 ---
 title: Générer une liste de contrôle d’implémentation dans les projets de collègues
 description: Découvrez comment les projets de collègues génèrent une liste de contrôle d’implémentation préremplie à partir de votre plan des guides d’implémentation, avec des étapes que vous pouvez affecter et suivre.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -17,7 +37,7 @@ Si vous dirigez une implémentation, exécutez des étapes techniques ou avez si
 >
 >Tenez compte des points suivants :
 >
->* Cette fonction fait partie d’un workflow plus large et facultatif : étapes d’implémentation ou de mise à niveau personnalisées (voir [Planifier votre implémentation avec un collègue](./implementation-guide.md)), implémentation (cette liste de contrôle) et validation (par exemple, [Valider votre Adobe Analytics pour la mise à niveau de Customer Journey Analytics](./data-validation-aa-cja.md) ou [Valider votre implémentation de Streaming Media](./streaming-media-validation.md)). Vous n’avez pas besoin d’utiliser les trois étapes, mais la génération de cette liste de contrôle nécessite un plan de guide d’implémentation terminé.
+>* Cette fonctionnalité fait partie d’un workflow plus large et facultatif : étapes d’implémentation ou de mise à niveau personnalisées (voir [Planifier votre implémentation avec un collègue](./implementation-guide.md)), implémentation (cette liste de contrôle) et validation (par exemple, [Valider votre mise à niveau d’Adobe Analytics vers Customer Journey Analytics](./data-validation-aa-cja.md) ou [Valider votre implémentation Streaming Media](./streaming-media-validation.md)). Vous n’avez pas besoin d’utiliser les trois étapes, mais la génération de cette liste de contrôle nécessite un plan de guide d’implémentation terminé.
 >* Les étapes que Coworker exécute ou aide à inclure automatiquement un signal de confiance ou de vérification. Passez en revue ces étapes avant de les marquer comme terminées — Mon collègue ne présente pas les résultats automatisés comme des faits vérifiés.
 
 Utilisez cette liste de contrôle pour :
@@ -32,6 +52,9 @@ Utilisez cette liste de contrôle pour :
 
 * Introduisez des points de contrôle d’approbation pour les étapes qui doivent être approuvées avant que votre équipe n’avance.
 
+## Planification d’une implémentation de Customer Journey Analytics : plan détaillé
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Avant de commencer
 
@@ -50,8 +73,8 @@ Pour générer une liste de contrôle d’implémentation, vous avez besoin des 
 Avant d’utiliser cette fonctionnalité, tenez compte des points suivants :
 
 * **Ne possède pas le contenu du guide** : cette fonctionnalité consomme les plans des compétences du guide d’implémentation. Il ne crée ni ne conserve ce contenu sous-jacent.
-* **Le comportement de synchronisation n’est pas encore entièrement défini** : la liste de contrôle est destinée à rester synchronisée avec les mises à jour de votre plan de guide d’implémentation, mais le mécanisme de synchronisation exact est toujours en cours de définition. Recherchez manuellement les mises à jour du plan directeur si votre implémentation s’étend sur une longue période.
-* **Requires Coworker Projects** : cette fonctionnalité dépend de la plateforme Coworker Projects disponible dans votre entreprise.
+* **Le comportement de synchronisation n&#39;est pas encore entièrement défini** : la liste de contrôle est destinée à rester synchronisée avec les mises à jour de votre plan de guide d&#39;implémentation, mais le mécanisme de synchronisation exact est toujours en cours de définition. Recherchez manuellement les mises à jour du plan directeur si votre implémentation s’étend sur une longue période.
+* **Nécessite des projets de collègues** : cette fonctionnalité dépend de la plateforme des projets de collègues disponible dans votre organisation.
 
 ## Générer une liste de contrôle
 
@@ -59,9 +82,9 @@ Avant d’utiliser cette fonctionnalité, tenez compte des points suivants :
 
 1. Connectez-vous à un collègue.
 
-1. Sélectionnez [!UICONTROL **Projets**] dans le rail de navigation.
+1. Select [!UICONTROL **Projets**] dans le rail de navigation.
 
-1. Sélectionnez [!UICONTROL **Nouveau projet**], puis sélectionnez le playbook prédéfini qui correspond à votre plan de guide de mise en œuvre.
+1. Select [!UICONTROL **Nouveau projet**], puis sélectionnez le playbook prédéfini qui correspond à votre plan de guide d’implémentation.
 
    Coworker transforme votre plan en un projet pré-renseigné avec les étapes ordonnées pour votre chemin.
 
@@ -69,7 +92,7 @@ Avant d’utiliser cette fonctionnalité, tenez compte des points suivants :
 
 Coworker génère votre liste de contrôle d’implémentation en tant que projet de collègue à partir duquel vous et votre équipe pouvez travailler.
 
-**Vue Projet**
+**Vue du projet**
 
 Votre projet regroupe les étapes de mise en œuvre ordonnées de votre plan. Pour chaque étape, vous pouvez :
 
