@@ -54,7 +54,7 @@ Utilisez cette liste de contrôle pour :
 
 ## Planification d’une implémentation de Customer Journey Analytics : plan détaillé
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510422/?captions=fre_fr&learn=on&enablevpops)
 
 ## Avant de commencer
 

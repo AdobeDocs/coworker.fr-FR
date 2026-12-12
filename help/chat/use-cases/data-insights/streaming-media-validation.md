@@ -64,7 +64,7 @@ Utilisez cette compétence pour :
 
 ## Planification, implémentation et validation d’une implémentation de Streaming Media
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510445/?captions=fre_fr&learn=on&enablevpops)
 
 ## Avant de commencer
 
