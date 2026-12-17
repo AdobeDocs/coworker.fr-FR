@@ -4,9 +4,9 @@ title: Workflows de conversation avec un collègue
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
+source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
 workflow-type: tm+mt
-source-wordcount: '9619'
+source-wordcount: '9613'
 ht-degree: 8%
 ---
 # Workflows de conversation avec un collègue {#use-cases}
@@ -308,8 +308,8 @@ Utilisez la discussion avec vos collègues pour rechercher et mettre à jour des
 **Informations connexes**
 
 * [Prise en main d&#39;Adobe Campaign](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/get-started){target="_blank"} fournit un aperçu d&#39;Adobe Campaign v8.
-* [Utiliser l&#39;IA](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
-* [Utiliser l’IA dans Campaign Web](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/start/ai-features){target="_blank"} explique comment ouvrir un collègue depuis Campaign Web et répertorie les invites suggérées.
+* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
+* [Collègue dans Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} explique comment ouvrir un collègue dans Campaign Web et répertorie les invites suggérées.
 
 ## Optimisation
 
