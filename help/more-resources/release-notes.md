@@ -4,10 +4,10 @@ description: Découvrez les versions et les mises à jour de fonctionnalités d�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 79%
+source-wordcount: '226'
+ht-degree: 75%
 ---
 # Notes de mise à jour {#release-notes}
 
@@ -29,7 +29,7 @@ Utilisez Coworker dans la langue prise en charge et traduisez le contenu pour vo
 
 | Fonctionnalité | Description |
 | --- | --- |
-| Préparation globale | Utilisez une expérience de produit localisée, discutez avec Coworker Chat dans les langues prises en charge et traduisez du texte et du texte enrichi. L’interface et les langues de conversation incluent l’anglais, l’espagnol, le français, l’allemand, l’italien, le portugais brésilien, le chinois simplifié, le chinois traditionnel, le japonais et le coréen. La compétence Localisation du contenu prend en charge les 21 langues répertoriées dans [Langues prises en charge pour la traduction](/help/global-readiness.md#supported-translation-languages). Coworker vérifie les paires de langues prises en charge avant de les traduire. Pour plus d’informations, consultez la [disponibilité des langues](/help/global-readiness.md#language-availability). En savoir plus sur la [préparation globale](/help/global-readiness.md). |
+| Préparation globale | Utilisez une expérience de produit localisée, discutez avec Coworker Chat dans les langues prises en charge et traduisez du texte et du texte enrichi. L’interface et les langues de conversation incluent l’anglais, l’espagnol, le français, l’allemand, l’italien, le portugais brésilien, le chinois simplifié, le chinois traditionnel, le japonais et le coréen. La compétence Localisation du contenu prend en charge les 21 langues répertoriées dans [Langues prises en charge pour la traduction](/help/global-readiness.md#supported-translation-languages). Un collègue vérifie les paires de langues source et cible prises en charge avant la traduction. Pour plus d’informations, consultez la [disponibilité des langues](/help/global-readiness.md#language-availability). En savoir plus sur la [préparation globale](/help/global-readiness.md). |
 
 ## Notes de mise à jour centrales de CX Enterprise {#cx-enterprise-release-notes}
 
