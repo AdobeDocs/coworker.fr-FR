@@ -308,7 +308,7 @@ Utilisez la discussion avec vos collègues pour rechercher et mettre à jour des
 **Informations connexes**
 
 * [Prise en main d&#39;Adobe Campaign](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/get-started){target="_blank"} fournit un aperçu d&#39;Adobe Campaign v8.
-* [Coworker](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
+* [Coworker](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/coworker){target="_blank"} fournit un aperçu de Coworker et des compétences disponibles dans Adobe Campaign v8.
 * [Collègue dans Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} explique comment ouvrir un collègue dans Campaign Web et répertorie les invites suggérées.
 
 ## Optimisation
